@@ -8,10 +8,7 @@ import {
   MapPin,
   Menu,
   MessageCircle,
-  Pause,
   Play,
-  Volume2,
-  VolumeX,
   X,
 } from "lucide-react";
 import { MARKETING_CONTACT, type RealVideoShowcase } from "@/lib/marketing-data";
@@ -75,34 +72,7 @@ export function ReelVideoCard({
   video: RealVideoShowcase;
   variant?: "dark" | "light";
 }) {
-  const videoRef = useRef<HTMLVideoElement>(null);
-  const [playing, setPlaying] = useState(false);
-  const [muted, setMuted] = useState(false);
-  const [hasStarted, setHasStarted] = useState(false);
-
-  const togglePlay = () => {
-    const el = videoRef.current;
-    if (!el) return;
-    if (el.paused) {
-      if (!hasStarted) {
-        el.currentTime = 0;
-        setHasStarted(true);
-      }
-      el.play().catch(() => {});
-      setPlaying(true);
-    } else {
-      el.pause();
-      setPlaying(false);
-    }
-  };
-
-  const toggleMute = (e: React.MouseEvent) => {
-    e.stopPropagation();
-    const el = videoRef.current;
-    if (!el) return;
-    el.muted = !el.muted;
-    setMuted(el.muted);
-  };
+  const [embedActive, setEmbedActive] = useState(false);
 
   return (
     <article
@@ -113,71 +83,81 @@ export function ReelVideoCard({
       }`}
     >
       <div className="relative aspect-[9/16] w-full overflow-hidden bg-black">
-        <video
-          ref={videoRef}
-          src={video.videoSrc}
-          playsInline
-          loop
-          preload="metadata"
-          muted={muted}
-          onLoadedMetadata={(e) => {
-            if (!hasStarted && e.currentTarget.paused) {
-              e.currentTarget.currentTime = 0.8;
-            }
-          }}
-          onPlay={() => setPlaying(true)}
-          onPause={() => setPlaying(false)}
-          onClick={togglePlay}
-          className="h-full w-full cursor-pointer object-cover"
-        />
+        {embedActive ? (
+          <iframe
+            src={`${video.drivePreviewUrl}?autoplay=1`}
+            title={video.title}
+            allow="autoplay; fullscreen"
+            allowFullScreen
+            loading="lazy"
+            className="h-full w-full border-0"
+          />
+        ) : (
+          <>
+            <img
+              src={video.posterSrc}
+              alt={video.title}
+              loading="lazy"
+              className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+            />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30" />
 
-        {/* Top badges */}
-        <div className="pointer-events-none absolute left-3 right-3 top-3 flex items-center justify-between gap-2">
-          <span className="rounded-full bg-black/75 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
-            {video.aspect} · {video.duration}
-          </span>
-          <div className="pointer-events-auto flex items-center gap-1.5">
-            {playing && (
-              <button
-                type="button"
-                onClick={togglePlay}
-                aria-label={`Pause ${video.title}`}
-                className="grid h-8 w-8 place-items-center rounded-full bg-[#b80008] text-white shadow-md transition-transform hover:scale-105"
-              >
-                <Pause size={13} />
-              </button>
-            )}
+            {/* Top badges */}
+            <div className="pointer-events-none absolute left-3 right-3 top-3 flex items-center justify-between gap-2">
+              <span className="rounded-full bg-black/75 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
+                {video.aspect} · {video.duration}
+              </span>
+              <span className="rounded-full bg-black/70 px-2.5 py-1 text-[10px] font-semibold text-white/90 backdrop-blur-sm">
+                Drive Stream
+              </span>
+            </div>
+
+            {/* Center Play Button (lazy-loads Drive preview iframe on click) */}
             <button
               type="button"
-              onClick={toggleMute}
-              aria-label={muted ? "Unmute video" : "Mute video"}
-              className="grid h-8 w-8 place-items-center rounded-full bg-black/70 text-white backdrop-blur-sm transition-colors hover:bg-[#b80008]"
+              onClick={() => setEmbedActive(true)}
+              aria-label={`Play ${video.title}`}
+              className="absolute inset-0 flex items-center justify-center bg-black/10 transition-colors hover:bg-black/25"
             >
-              {muted ? <VolumeX size={14} /> : <Volume2 size={14} />}
+              <span className="grid h-14 w-14 place-items-center rounded-full bg-[#b80008]/95 text-white shadow-2xl transition-transform hover:scale-110">
+                <Play size={22} className="ml-0.5" fill="currentColor" />
+              </span>
             </button>
-          </div>
-        </div>
-
-        {/* Center Play Overlay (hidden while playing so video stays unobstructed) */}
-        {!playing && (
-          <button
-            type="button"
-            onClick={togglePlay}
-            aria-label={`Play ${video.title}`}
-            className="absolute inset-0 flex items-center justify-center bg-black/20 transition-opacity hover:bg-black/30"
-          >
-            <span className="grid h-14 w-14 place-items-center rounded-full bg-[#b80008]/95 text-white shadow-2xl transition-transform hover:scale-110">
-              <Play size={22} className="ml-0.5" fill="currentColor" />
-            </span>
-          </button>
+          </>
         )}
       </div>
 
       <div className="flex flex-1 flex-col justify-between p-4">
         <div>
-          <p className="text-[10px] font-bold uppercase tracking-wider text-[#b80008]">
-            {video.subtitle}
-          </p>
+          <div className="flex items-center justify-between gap-2">
+            <p className="text-[10px] font-bold uppercase tracking-wider text-[#b80008]">
+              {video.subtitle}
+            </p>
+            <div className="flex items-center gap-2">
+              {embedActive && (
+                <button
+                  type="button"
+                  onClick={() => setEmbedActive(false)}
+                  aria-label={`Close video player for ${video.title}`}
+                  className="inline-flex items-center gap-1 rounded-full bg-[#b80008] px-2 py-0.5 text-[10px] font-bold text-white transition-colors hover:bg-[#111]"
+                >
+                  <X size={10} /> Close
+                </button>
+              )}
+              <a
+                href={video.driveViewUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`inline-flex items-center gap-0.5 text-[10px] font-bold transition-colors ${
+                  variant === "dark"
+                    ? "text-neutral-400 hover:text-white"
+                    : "text-neutral-500 hover:text-[#b80008]"
+                }`}
+              >
+                Drive <ArrowUpRight size={11} aria-hidden="true" />
+              </a>
+            </div>
+          </div>
           <h4 className="mt-1 text-sm font-extrabold leading-snug">{video.title}</h4>
           <p
             className={`mt-1.5 text-xs leading-relaxed ${

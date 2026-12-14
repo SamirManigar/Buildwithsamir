@@ -635,7 +635,10 @@ export interface RealVideoShowcase {
   title: string;
   subtitle: string;
   category: "product-ad" | "creator-edit";
-  videoSrc: string;
+  driveFileId: string;
+  drivePreviewUrl: string;
+  driveViewUrl: string;
+  posterSrc: string;
   duration: string;
   aspect: "9:16";
   tools: string[];
@@ -649,7 +652,10 @@ export const REAL_PRODUCT_ADS: RealVideoShowcase[] = [
     title: "Byredo Bal D'Afrique — Fragrance in Motion",
     subtitle: "Luxury Fragrance Commercial · 9:16",
     category: "product-ad",
-    videoSrc: "/marketing/videos/product-ad-bal-dafrique.mp4",
+    driveFileId: "1LfKnwnAgGx0v9xwqViYwrwVFqECM5EzF",
+    drivePreviewUrl: "https://drive.google.com/file/d/1LfKnwnAgGx0v9xwqViYwrwVFqECM5EzF/preview",
+    driveViewUrl: "https://drive.google.com/file/d/1LfKnwnAgGx0v9xwqViYwrwVFqECM5EzF/view",
+    posterSrc: "/marketing/posters/bal-dafrique.jpg",
     duration: "0:30",
     aspect: "9:16",
     tools: ["Google Flow", "CapCut", "Clipchamp", "Sound Design"],
@@ -666,7 +672,10 @@ export const REAL_PRODUCT_ADS: RealVideoShowcase[] = [
     title: "Dual Vision Eyewear — Architectural Lookbook",
     subtitle: "Minimalist Eyewear Product Ad · 9:16",
     category: "product-ad",
-    videoSrc: "/marketing/videos/product-ad-dual-vision.mp4",
+    driveFileId: "17A31gV2OAgxfoF7rQdsDJmk09KfgxaKR",
+    drivePreviewUrl: "https://drive.google.com/file/d/17A31gV2OAgxfoF7rQdsDJmk09KfgxaKR/preview",
+    driveViewUrl: "https://drive.google.com/file/d/17A31gV2OAgxfoF7rQdsDJmk09KfgxaKR/view",
+    posterSrc: "/marketing/posters/dual-vision.jpg",
     duration: "0:20",
     aspect: "9:16",
     tools: ["Google Flow", "CapCut", "Clipchamp", "Color Grading"],
@@ -683,7 +692,10 @@ export const REAL_PRODUCT_ADS: RealVideoShowcase[] = [
     title: "AEON Prestige 41 — Luxury Timepiece Film",
     subtitle: "Horology Commercial Ad · 9:16",
     category: "product-ad",
-    videoSrc: "/marketing/videos/product-ad-aeon-watch.mp4",
+    driveFileId: "11vQ-makXgGUBCvD6iX8VO8b0KjJqlkak",
+    drivePreviewUrl: "https://drive.google.com/file/d/11vQ-makXgGUBCvD6iX8VO8b0KjJqlkak/preview",
+    driveViewUrl: "https://drive.google.com/file/d/11vQ-makXgGUBCvD6iX8VO8b0KjJqlkak/view",
+    posterSrc: "/marketing/posters/aeon-watch.jpg",
     duration: "0:30",
     aspect: "9:16",
     tools: ["Google Flow", "CapCut", "Clipchamp", "Motion Pacing"],
@@ -703,7 +715,10 @@ export const REAL_CREATOR_EDITS: RealVideoShowcase[] = [
     title: "Motion Design — Retention & Proof Overlays",
     subtitle: "Edited Creator Reel · 9:16",
     category: "creator-edit",
-    videoSrc: "/marketing/videos/motion-design-reel.mp4",
+    driveFileId: "18SWAMv8ROY_dMQRxwbqch54nfGISlW2_",
+    drivePreviewUrl: "https://drive.google.com/file/d/18SWAMv8ROY_dMQRxwbqch54nfGISlW2_/preview",
+    driveViewUrl: "https://drive.google.com/file/d/18SWAMv8ROY_dMQRxwbqch54nfGISlW2_/view",
+    posterSrc: "/marketing/posters/motion-design-reel.jpg",
     duration: "0:37",
     aspect: "9:16",
     tools: ["CapCut", "Clipchamp", "Motion Overlays", "Kinetic Type"],
@@ -720,7 +735,10 @@ export const REAL_CREATOR_EDITS: RealVideoShowcase[] = [
     title: "Meta Ads Breakdown — UI & 3D Compositing",
     subtitle: "Educational Creator Reel · 9:16",
     category: "creator-edit",
-    videoSrc: "/marketing/videos/meta-ads-creator-reel.mp4",
+    driveFileId: "1jrGs_TgcBh9EI4XZi77CiU4MpearjFX8",
+    drivePreviewUrl: "https://drive.google.com/file/d/1jrGs_TgcBh9EI4XZi77CiU4MpearjFX8/preview",
+    driveViewUrl: "https://drive.google.com/file/d/1jrGs_TgcBh9EI4XZi77CiU4MpearjFX8/view",
+    posterSrc: "/marketing/posters/meta-ads-creator-reel.jpg",
     duration: "0:50",
     aspect: "9:16",
     tools: ["CapCut", "Clipchamp", "Screen Motion UI", "3D Assets"],
@@ -737,7 +755,10 @@ export const REAL_CREATOR_EDITS: RealVideoShowcase[] = [
     title: "Creator Storytelling — Pacing & Diagram Cuts",
     subtitle: "Fast-Cut Creator Reel · 9:16",
     category: "creator-edit",
-    videoSrc: "/marketing/videos/study-storytelling-reel.mp4",
+    driveFileId: "1WUjixrSw_UEcZtkS1hOZGOqG40qi77ca",
+    drivePreviewUrl: "https://drive.google.com/file/d/1WUjixrSw_UEcZtkS1hOZGOqG40qi77ca/preview",
+    driveViewUrl: "https://drive.google.com/file/d/1WUjixrSw_UEcZtkS1hOZGOqG40qi77ca/view",
+    posterSrc: "/marketing/posters/study-storytelling-reel.jpg",
     duration: "0:55",
     aspect: "9:16",
     tools: ["CapCut", "Clipchamp", "B-Roll Pacing", "Captions"],
