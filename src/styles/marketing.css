@@ -1,0 +1,183 @@
+/* Behance-matched Editorial Crimson & White Design System for /marketing */
+
+.marketing-shell {
+  color-scheme: light;
+  background-color: #ffffff;
+  color: #141414;
+  font-family: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+}
+
+.font-cover-display {
+  font-family: "Anton", Impact, sans-serif;
+  letter-spacing: -0.015em;
+}
+
+.font-behance-heavy {
+  font-family: "Montserrat", "Plus Jakarta Sans", sans-serif;
+  font-weight: 900;
+}
+
+.font-behance-brush {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+}
+
+.font-behance-script {
+  font-family: "Sacramento", cursive;
+  font-weight: 400;
+}
+
+/* Deep Crimson Cover Gradient with subtle vertical editorial ribbing */
+.behance-cover-bg {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.1) 0px,
+      rgba(0, 0, 0, 0.1) 2px,
+      transparent 2px,
+      transparent 7px
+    ),
+    radial-gradient(circle at 18% 58%, #df0008 0%, #8f0004 38%, #2a0001 82%, #130001 100%);
+}
+
+.behance-portfolio-word {
+  background: linear-gradient(180deg, #ff1e24 0%, #cf080f 55%, #7c0004 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-brand-red {
+  background-color: #b80008;
+}
+
+.text-brand-red {
+  color: #b80008;
+}
+
+.border-brand-red {
+  border-color: #b80008;
+}
+
+/* Subtle Ken Burns motion for interactive storyboard ad preview */
+@keyframes ken-burns-slow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.07) translate3d(-1%, -1%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: ken-burns-slow 9s ease-in-out infinite;
+}
+
+/* Hero cover & editorial motion keyframes */
+@keyframes cover-hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes float-badge {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes dash-flow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.animate-cover-in {
+  animation: cover-hero-in 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-cover-in-delay {
+  animation: cover-hero-in 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both;
+}
+
+.animate-float-badge {
+  animation: float-badge 4.5s ease-in-out infinite;
+}
+
+.animate-dash-flow path:first-child {
+  animation: dash-flow 2.8s linear infinite;
+}
+
+/* Scroll-triggered reveal transitions */
+.m-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.m-reveal-left {
+  opacity: 0;
+  transform: translateX(-20px);
+  transition:
+    opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.m-reveal-right {
+  opacity: 0;
+  transform: translateX(20px);
+  transition:
+    opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.m-reveal.is-visible,
+.m-reveal-left.is-visible,
+.m-reveal-right.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Subtle interactive card lift */
+.m-card-lift {
+  transition:
+    transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.m-card-lift:hover {
+  transform: translateY(-4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .m-reveal,
+  .m-reveal-left,
+  .m-reveal-right,
+  .animate-cover-in,
+  .animate-cover-in-delay,
+  .animate-float-badge,
+  .animate-ken-burns,
+  .animate-dash-flow path:first-child {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}

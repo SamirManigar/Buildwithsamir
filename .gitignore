@@ -12,6 +12,7 @@ dist
 dist-ssr
 .output
 .vinxi
+/public/assets/
 .tanstack/**
 .nitro
 *.local
