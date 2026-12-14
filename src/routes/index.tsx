@@ -1,22 +1,18 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Nav } from "@/components/portfolio/Nav";
-import { Hero } from "@/components/portfolio/Hero";
-import { Stack } from "@/components/portfolio/Stack";
-import { Projects } from "@/components/portfolio/Projects";
-import { Timeline } from "@/components/portfolio/Timeline";
-import { Contact } from "@/components/portfolio/Contact";
-import { Footer } from "@/components/portfolio/Footer";
+import { DevPortfolioPage } from "@/components/portfolio/DevPortfolioPage";
+import devEditorialCss from "../styles/dev-editorial.css?url";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       {
-        title: "Samir Ahmad Manigar — Expert Full Stack Developer & AI Workflow Architect",
+        title:
+          "Samir Ahmad Manigar — Computer Science Graduate | Software Trainee / Junior Developer",
       },
       {
         name: "description",
         content:
-          "Expert Full Stack Developer & AI Engineer shipping production-ready web apps with Next.js, React, Node.js, and LLMs. Specializing in agentic workflows and AI-integrated systems.",
+          "B.Sc. Computer Science graduate seeking Software Engineer Trainee, Junior Developer, QA Trainee, or Software Intern roles. Python, SQL, web prototyping, testing, and deployment workflows.",
       },
       {
         name: "author",
@@ -24,121 +20,96 @@ export const Route = createFileRoute("/")({
       },
       {
         property: "og:title",
-        content: "Samir Ahmad Manigar — Full Stack Developer & AI Workflow Builder",
+        content: "Samir Ahmad Manigar — Software Trainee / Junior Developer Portfolio",
       },
       {
         property: "og:description",
         content:
-          "Specializing in rapid, AI-integrated applications and agentic workflows. Founder at Aurion Stack. Based in Goa, India.",
+          "Computer Science graduate in Goa, India. Python, SQL, HTML/CSS, React/Next.js familiarity, Supabase, Git/GitHub, and Lenovo LEAP AI internship.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://buildwithsamir.dev" },
       { property: "og:image", content: "https://buildwithsamir.dev/og-image.png" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Samir Ahmad Manigar — Full Stack Developer & AI Workflow Builder" },
-      { name: "twitter:description", content: "Specializing in rapid, AI-integrated applications and agentic workflows. Founder at Aurion Stack. Based in Goa, India." },
+      {
+        name: "twitter:title",
+        content: "Samir Ahmad Manigar — Software Trainee / Junior Developer Portfolio",
+      },
+      {
+        name: "twitter:description",
+        content:
+          "B.Sc. Computer Science graduate seeking Software Engineer Trainee, Junior Developer, QA Trainee, or Software Intern roles.",
+      },
       { name: "twitter:image", content: "https://buildwithsamir.dev/og-image.png" },
     ],
     links: [
       { rel: "canonical", href: "https://buildwithsamir.dev/" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@700;800;900&family=Pacifico&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sacramento&display=swap",
+      },
+      {
+        rel: "stylesheet",
+        href: devEditorialCss,
+      },
     ],
     children: (
-      <>
-        <script type="application/ld+json">
-          {JSON.stringify({
-            "@context": "https://schema.org",
-            "@graph": [
-              {
-                "@type": "Person",
+      <script type="application/ld+json">
+        {JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Person",
+              "@id": "https://buildwithsamir.dev/#person",
+              name: "Samir Ahmad Manigar",
+              url: "https://buildwithsamir.dev",
+              image: "https://buildwithsamir.dev/og-image.png",
+              jobTitle: "Computer Science Graduate | Software Trainee / Junior Developer",
+              address: {
+                "@type": "PostalAddress",
+                addressLocality: "Goa",
+                addressCountry: "IN",
+              },
+              sameAs: [
+                "https://github.com/SamirManigar",
+                "https://www.linkedin.com/in/samir-manigar",
+              ],
+              description:
+                "B.Sc. Computer Science graduate seeking Software Engineer Trainee, Junior Developer, QA Trainee, or Software Intern roles.",
+              knowsAbout: [
+                "Python",
+                "SQL",
+                "JavaScript",
+                "HTML",
+                "CSS",
+                "React",
+                "Next.js",
+                "Supabase",
+                "Git",
+                "DBMS",
+                "Software Engineering",
+                "Testing & Debugging",
+              ],
+              alumniOf: {
+                "@type": "CollegeOrUniversity",
+                name: "DMC College, Assagao (Goa University)",
+              },
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://buildwithsamir.dev/#website",
+              url: "https://buildwithsamir.dev",
+              name: "Samir Ahmad Manigar",
+              description:
+                "Software Trainee and Computer Science Graduate portfolio of Samir Ahmad Manigar.",
+              publisher: {
                 "@id": "https://buildwithsamir.dev/#person",
-                "name": "Samir Ahmad Manigar",
-                "url": "https://buildwithsamir.dev",
-                "image": "https://buildwithsamir.dev/og-image.png",
-                "jobTitle": "Expert Full Stack Developer & AI Engineer",
-                "address": {
-                  "@type": "PostalAddress",
-                  "addressLocality": "Goa",
-                  "addressCountry": "IN"
-                },
-                "sameAs": [
-                  "https://github.com/SamirManigar",
-                  "https://aurionstack.dev"
-                ],
-                "description": "Expert Full Stack Developer & AI Engineer specializing in Next.js, React, Node.js, and Agentic AI workflows.",
-                "knowsAbout": [
-                  "React", "Next.js", "TypeScript", "Node.js", "AI Workflows", "LLM Integration", "Agentic AI", "Python"
-                ],
-                "alumniOf": {
-                  "@type": "CollegeOrUniversity",
-                  "name": "DMC College, Assagao"
-                },
-                "worksFor": {
-                  "@type": "Organization",
-                  "name": "Aurion Stack"
-                }
               },
-              {
-                "@type": "WebSite",
-                "@id": "https://buildwithsamir.dev/#website",
-                "url": "https://buildwithsamir.dev",
-                "name": "Samir Ahmad Manigar",
-                "description": "Portfolio of Samir Ahmad Manigar, Full Stack Developer & AI Engineer.",
-                "publisher": {
-                  "@id": "https://buildwithsamir.dev/#person"
-                },
-                "potentialAction": {
-                  "@type": "SearchAction",
-                  "target": {
-                    "@type": "EntryPoint",
-                    "urlTemplate": "https://buildwithsamir.dev?q={search_term_string}"
-                  },
-                  "query-input": "required name=search_term_string"
-                }
-              },
-              {
-                "@type": "ProfessionalService",
-                "@id": "https://aurionstack.dev/#service",
-                "name": "Aurion Stack",
-                "description": "AI agency focused on AI automation and modern web engineering.",
-                "url": "https://aurionstack.dev",
-                "address": {
-                  "@type": "PostalAddress",
-                  "addressLocality": "Goa",
-                  "addressCountry": "IN"
-                },
-                "areaServed": "Worldwide"
-              },
-              {
-                "@type": "BreadcrumbList",
-                "@id": "https://buildwithsamir.dev/#breadcrumb",
-                "itemListElement": [
-                  {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Home",
-                    "item": "https://buildwithsamir.dev/"
-                  }
-                ]
-              }
-            ]
-          })}
-        </script>
-      </>
+            },
+          ],
+        })}
+      </script>
     ),
   }),
-  component: Index,
+  component: DevPortfolioPage,
 });
-
-function Index() {
-  return (
-    <main className="relative min-h-screen overflow-x-hidden bg-background text-foreground">
-      <Nav />
-      <Hero />
-      <Stack />
-      <Projects />
-      <Timeline />
-      <Contact />
-      <Footer />
-    </main>
-  );
-}
