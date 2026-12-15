@@ -1,16 +1,24 @@
 export const MARKETING_CONTACT = {
   name: "Samir Ahmad Manigar",
   firstName: "Samir",
+  roleTitle: "Digital Content & Social Media Marketing",
+  summary:
+    "B.Sc. Computer Science graduate with practical project experience in social media content creation, short-form video concepts, product promotion, audience research, YouTube SEO, digital outreach and AI-assisted creative workflows. Combining creative execution with technical knowledge of digital products and automation.",
   location: "Goa, India",
-  availability: "Full-time · Mapusa commute",
+  availability:
+    "Open to Social Media, Digital Content and Digital Marketing opportunities in Goa and remote roles across India.",
   email: "sameermanigar643@gmail.com",
   whatsapp: "+919322974288",
   whatsappDisplay: "+91 9322974288",
   instagramHandle: "@pixeon_4k",
-  youtubeHandles: ["@NoCreditAI", "@KuroRep"],
+  instagramUrl: "https://www.instagram.com/pixeon_4k/",
+  youtubeChannels: [
+    { handle: "@NoCreditAI", url: "https://www.youtube.com/@NoCreditAI" },
+    { handle: "@KuroRep", url: "https://www.youtube.com/@KuroRep" },
+  ],
+  linkedinUrl: "https://www.linkedin.com/in/samir-manigar",
+  githubUrl: "https://github.com/SamirManigar",
   resume: "/samir-manigar-social-media-marketing-resume.pdf",
-  github: "https://github.com/SamirManigar",
-  agency: "https://aurionstack.dev",
 };
 
 export const EDUCATION_LIST = [
@@ -26,22 +34,22 @@ export const CREDENTIALS_LIST = [
   {
     period: "JUN 2025 – AUG 2025",
     title: "AI INTERN · LENOVO LEAP",
-    org: "NextGen Scholar Program (60+ hrs ML & Data)",
+    org: "NextGen Scholar Program (60+ hrs ML & Data Fundamentals)",
   },
   {
-    period: "ONGOING",
+    period: "INDEPENDENT",
     title: "CREATOR CHANNELS",
     org: "YouTube (@NoCreditAI, @KuroRep) · IG (@pixeon_4k)",
   },
   {
-    period: "ONGOING",
-    title: "PRODUCT PROMOTION & OUTREACH",
+    period: "INDEPENDENT",
+    title: "PRODUCT & OUTREACH EXPERIMENTS",
     org: "RevQR · AurionStack · GapTuber · VisioScript",
   },
   {
-    period: "CERTIFIED",
-    title: "PYTHON & ETHICAL HACKING",
-    org: "Technical & Workflow Automation Foundation",
+    period: "FOUNDATION",
+    title: "PYTHON & TECHNICAL WORKFLOWS",
+    org: "Web prototyping, APIs & automation literacy",
   },
 ];
 
@@ -57,175 +65,185 @@ export const SOFTWARE_TOOLS = [
   { name: "GBP", short: "GB", color: "#1A73E8" },
 ];
 
-export const SKILLS_LIST = [
-  "Social Media Account Management",
-  "Content Planning & Scheduling",
-  "Content Calendar Development",
-  "Platform-Specific Hook & Caption Writing",
-  "Reels & Short-Form Video Concepts",
-  "Canva Design & Brand Posters",
-  "CapCut & Clipchamp Video Editing",
-  "Trend, Outlier & Competitor Research",
-  "AI Product Ad Video Creation (Google Flow)",
-  "YouTube Thumbnail Direction & Packaging",
-  "Reddit & Local Business Prospecting",
-  "WhatsApp & Email Product Outreach",
+export const WHAT_I_CONTRIBUTE = [
+  "Content ideation and planning",
+  "Short-form promotional content",
+  "Social media creative development",
+  "Product video concepts",
+  "Audience and competitor research",
+  "AI-assisted creative workflows",
+  "Basic analytics interpretation",
+  "Digital outreach and prospect research",
 ];
 
-export const EXPERTISE_LIST = [
-  "Instagram Visual Direction & Growth (@pixeon_4k)",
-  "YouTube SEO, Packaging & Workflow (@NoCreditAI, @KuroRep)",
-  "Meta Business Suite & Campaign Support",
-  "Product Promotion & Commercial Video Direction",
-  "Google Business Profile & Local Lead Research",
-  "AI-Assisted Creative & Ad Workflows (Gemini + Flow)",
-  "Lead-Generation & Email Follow-Up Automation",
-  "Translating Technical Features into Clear Messaging",
+export const SKILL_CATEGORIES = [
+  {
+    title: "Content & Creative",
+    items: [
+      "Content planning",
+      "Reel concepts",
+      "Storytelling and hooks",
+      "Canva",
+      "CapCut & Clipchamp",
+      "Product advertisement concepts",
+      "Visual direction",
+    ],
+  },
+  {
+    title: "Social Media",
+    items: [
+      "YouTube Studio",
+      "Instagram content planning",
+      "Meta Business Suite fundamentals",
+      "Audience research",
+      "Competitor analysis",
+      "YouTube SEO",
+    ],
+  },
+  {
+    title: "AI & Technology",
+    items: [
+      "ChatGPT",
+      "Gemini",
+      "Google Flow",
+      "AI-assisted video workflows",
+      "Digital product understanding",
+      "Basic lead-generation automation",
+    ],
+  },
+  {
+    title: "Business & Outreach",
+    items: [
+      "Prospect research",
+      "Google Business Profile research",
+      "WhatsApp outreach",
+      "Email workflows",
+      "Product promotion",
+    ],
+  },
 ];
 
 export const TABLE_OF_CONTENTS = [
   {
     num: "1.",
-    title: "Social Media Management.",
-    desc: "Managing creator and brand presence across Instagram, YouTube, Meta, and outreach channels.",
-    href: "#social-media-management",
+    title: "Product Advertising Concepts.",
+    desc: "Self-initiated AI-assisted commercial video concepts and product storytelling.",
+    href: "#product-ads-work",
   },
   {
     num: "2.",
-    title: "Content Calendar & Strategy.",
-    desc: "Designing structured monthly content plans and repeatable publishing workflows.",
-    href: "#content-calendar",
+    title: "Creator Channels & Video Samples.",
+    desc: "Independent YouTube workflows (@NoCreditAI, @KuroRep) and creator reel editing samples.",
+    href: "#creator-work",
   },
   {
     num: "3.",
-    title: "Audience Engagement & Community Building.",
-    desc: "Building meaningful interaction across comments, Reddit communities, and WhatsApp outreach.",
-    href: "#audience-engagement",
+    title: "RevQR Promotional Project & Social.",
+    desc: "Product presentation, compliant review-access messaging, and Meta/Google UI demonstrations.",
+    href: "#revqr-social",
   },
   {
     num: "4.",
-    title: "Product Ads & Campaign Strategy.",
-    desc: "Directing AI product video ads, Reels commercials, and Meta / Google ad setups.",
-    href: "#advertising",
+    title: "Content Planning & Copywriting.",
+    desc: "Sample monthly trackers, weekly platform matrices, and promotional caption concepts.",
+    href: "#content-planning",
   },
   {
     num: "5.",
-    title: "Creative Content & Copywriting.",
-    desc: "Developing hooks, captions, campaign launches, and brand-focused social copy.",
-    href: "#creative-copywriting",
-  },
-  {
-    num: "6.",
-    title: "Leveraging AI & Automation.",
-    desc: "Prompt-engineered posters, Google Flow video ads, and email lead-gen workflows.",
-    href: "#leveraging-ai",
+    title: "Outreach & AI Creative Workflows.",
+    desc: "Google Business Profile research, outreach experiments, and AI poster systems.",
+    href: "#outreach-ai",
   },
 ];
 
 export const INSTAGRAM_BULLETS = [
-  "Creating engaging visual content aligned with @pixeon_4k brand identity",
-  "Designing Reels, carousels, and promotional creatives for audience retention",
+  "Creating visual concepts and grids aligned with @pixeon_4k identity",
+  "Planning Reels, carousels, and promotional creatives for short-form feeds",
   "Writing hook-first captions with relevant keywords and structured hashtags",
-  "Planning consistent weekly visual grids and posting cadences",
-  "Monitoring comments, shares, and saves to refine content angles",
-  "Testing short-form product ad concepts and AI-assisted visual hooks",
-  "Developing structured monthly content calendars across formats",
+  "Organizing consistent weekly visual themes and content calendars",
+  "Reviewing engagement signals (saves, shares, comments) to refine angles",
+  "Experimenting with AI-assisted product ad concepts and visual hooks",
 ];
 
 export const FACEBOOK_BULLETS = [
-  "Managing brand presence through consistent Meta page & cross-post activity",
-  "Adapting product creatives and short videos for local and broad audiences",
-  "Scheduling and organizing weekly posts via Meta Business Suite",
-  "Monitoring inbox inquiries, comments, and local business responses",
-  "Supporting promotional campaigns and local reach initiatives for RevQR",
-  "Reviewing audience insights to optimize posting windows and formats",
-  "Maintaining cohesive visual identity across Facebook and Instagram",
+  "Familiar with Meta Business Suite scheduling and page management fundamentals",
+  "Adapting product creatives and short videos for cross-platform placement",
+  "Structuring sample weekly posting queues across Facebook and Instagram",
+  "Responding clearly to comments, inbox questions, and local business inquiries",
+  "Currently developing practical Meta Ads Manager and campaign-setup skills",
 ];
 
 export const YOUTUBE_BULLETS = [
-  "Managing @NoCreditAI & @KuroRep channel positioning and publishing schedules",
-  "Conducting keyword, outlier, and competitor gap research (powered by GapTuber)",
-  "Writing SEO-friendly titles, descriptions, chapters, and search tags",
-  "Monitoring YouTube Studio analytics: CTR, watch time, and audience retention",
-  "Directing thumbnail concepts built around curiosity gaps and visual clarity",
-  "Structuring repeatable scripts and outlines from idea to upload (VisioScript)",
-  "Maintaining consistency across long-form videos and YouTube Shorts",
-];
-
-export const LINKEDIN_BULLETS = [
-  "Crafting clear, value-driven posts tailored for founders and local decision-makers",
-  "Translating technical AI and SaaS workflows into relatable business outcomes",
-  "Structuring carousel breakdowns and product launch updates for AurionStack",
-  "Writing concise, scannable copy optimized for dwell time and saves",
-  "Researching industry conversations across LinkedIn and Reddit communities",
-  "Supporting B2B visibility alongside targeted email and WhatsApp outreach",
-  "Tracking post impressions and engagement to double down on winning topics",
+  "Running independent creator channels @NoCreditAI and @KuroRep",
+  "Conducting keyword, outlier, and competitor gap research (with GapTuber)",
+  "Writing SEO-oriented titles, descriptions, chapters, and search tags",
+  "Reviewing YouTube Studio analytics: CTR, watch time, and audience retention",
+  "Directing thumbnail concepts focused on clarity and curiosity gaps",
+  "Structuring repeatable scripts and outlines from idea to publish (VisioScript)",
 ];
 
 export const CALENDAR_BULLETS = [
-  "Developing structured monthly content calendars aligned with launch goals",
-  "Planning repeatable content pillars across education, product demos, and proof",
-  "Organizing asset pipelines across Reels, Shorts, carousels, and YouTube",
-  "Scheduling multi-platform drops to keep brand presence consistent",
-  "Aligning hooks and creatives with trending formats and seasonal offers",
-  "Coordinating scripts, captions, visuals, and publish links in one tracker",
-  "Iterating weekly plans based on audience retention and reply feedback",
+  "Designing sample monthly content calendars around product and channel goals",
+  "Balancing educational posts, product demos, and short-form video hooks",
+  "Organizing copy, format, status, and asset links in a central sheet",
+  "Coordinating consistent multi-platform schedules across YouTube, Instagram, and outreach",
+  "Adjusting upcoming topics based on audience questions and platform trends",
 ];
 
 export const CALENDAR_TRACKER_ROWS = [
   {
     channel: "Instagram",
-    channelColor: "bg-pink-100 text-pink-800",
+    channelColor: "bg-pink-100 text-pink-900",
     day: "Mon",
-    status: "Published",
-    statusColor: "bg-emerald-100 text-emerald-800",
-    pillar: "Product Ad Reel",
-    topic: "RevQR 15-sec cafe table NFC + QR review hook",
+    status: "Concept Ready",
+    statusColor: "bg-emerald-100 text-emerald-900",
+    pillar: "Product Concept",
+    topic: "RevQR counter QR flow — easier access to customer reviews",
     format: "9:16 Reel",
     brand: "@pixeon_4k / RevQR",
   },
   {
     channel: "YouTube",
-    channelColor: "bg-red-100 text-red-800",
+    channelColor: "bg-red-100 text-red-900",
     day: "Wed",
-    status: "Scheduled",
-    statusColor: "bg-amber-100 text-amber-800",
+    status: "Planned",
+    statusColor: "bg-amber-100 text-amber-900",
     pillar: "Creator Long-Form",
-    topic: "AI automation breakdown + thumbnail A/B test",
+    topic: "AI workflow breakdown + title & thumbnail test concepts",
     format: "16:9 Video",
     brand: "@NoCreditAI",
   },
   {
     channel: "Instagram",
-    channelColor: "bg-pink-100 text-pink-800",
+    channelColor: "bg-pink-100 text-pink-900",
     day: "Thu",
     status: "In Progress",
-    statusColor: "bg-sky-100 text-sky-800",
+    statusColor: "bg-sky-100 text-sky-900",
     pillar: "Brand Carousel",
-    topic: "5-slide content ideation system (red/paper series)",
+    topic: "5-slide content ideation workflow (red/paper visual series)",
     format: "Carousel (5x)",
     brand: "@pixeon_4k",
   },
   {
     channel: "YouTube",
-    channelColor: "bg-red-100 text-red-800",
+    channelColor: "bg-red-100 text-red-900",
     day: "Fri",
-    status: "Scheduled",
-    statusColor: "bg-amber-100 text-amber-800",
+    status: "Drafted",
+    statusColor: "bg-amber-100 text-amber-900",
     pillar: "Shorts / Discovery",
-    topic: "High-retention hook cut from main episode",
+    topic: "Short-form hook cut repurposed from creator script outline",
     format: "YT Short",
     brand: "@KuroRep",
   },
   {
-    channel: "WhatsApp",
-    channelColor: "bg-green-100 text-green-800",
+    channel: "Outreach",
+    channelColor: "bg-emerald-100 text-emerald-900",
     day: "Sat",
-    status: "Planned",
-    statusColor: "bg-zinc-100 text-zinc-700",
-    pillar: "Local Outreach",
-    topic: "Goa hospitality GBP audit + RevQR demo clip",
-    format: "Direct Pitch",
+    status: "Experiment",
+    statusColor: "bg-zinc-200 text-zinc-800",
+    pillar: "Local Prospecting",
+    topic: "Goa hospitality GBP research + personalized WhatsApp intro",
+    format: "Direct Outreach",
     brand: "RevQR",
   },
 ];
@@ -233,188 +251,357 @@ export const CALENDAR_TRACKER_ROWS = [
 export const WEEKLY_MATRIX = [
   {
     platform: "YOUTUBE",
-    badgeClass: "bg-[#FF0000]/10 text-[#b80008]",
+    badgeClass: "bg-red-100 text-red-900",
     days: [
       "Keyword & Outlier Research",
       "Script Outline (VisioScript)",
       "Thumbnail & Title Pair",
       "Long-Form Publish",
       "Shorts Repurpose Cut",
-      "CTR & Retention Check",
+      "CTR & Retention Review",
       "Next Week Planning",
     ],
   },
   {
     platform: "INSTAGRAM",
-    badgeClass: "bg-pink-100 text-pink-800",
+    badgeClass: "bg-pink-100 text-pink-900",
     days: [
-      "9:16 Product Ad Reel",
+      "9:16 Product Ad Concept",
       "Story Poll / Behind Scenes",
       "Visual Carousel Drop",
-      "Trending Audio Hook",
+      "Short-Form Hook Test",
       "AI Poster Creative",
-      "Engagement & Replies",
-      "Grid Aesthetic Review",
+      "Comments & Replies",
+      "Grid Consistency Check",
     ],
   },
   {
     platform: "OUTREACH",
-    badgeClass: "bg-emerald-100 text-emerald-800",
+    badgeClass: "bg-emerald-100 text-emerald-900",
     days: [
-      "GBP Prospect List (20)",
-      "Reddit Thread Research",
-      "WhatsApp Demo Send",
-      "Email Sequence Trigger",
+      "GBP Prospect Research",
+      "Reddit Thread Listening",
+      "WhatsApp Intro Test",
+      "Email Sequence Draft",
       "Warm Follow-Up",
-      "Objection Notes",
+      "Feedback Notes",
       "Pipeline Cleanup",
     ],
   },
   {
-    platform: "META / ADS",
-    badgeClass: "bg-blue-100 text-blue-800",
+    platform: "AD STUDY",
+    badgeClass: "bg-blue-100 text-blue-900",
     days: [
-      "Hook Variant A/B Prep",
-      "Google Flow Render",
-      "CapCut Ad Pacing",
-      "Ad Copy & CTA Test",
-      "Audience Check",
-      "Creative Refresh",
-      "Weekly Report",
+      "Hook Variant Brainstorm",
+      "Google Flow Visuals",
+      "CapCut Pacing Edit",
+      "Ad Copy Practice",
+      "Audience Definition",
+      "Creative Iteration",
+      "Notes & Review",
     ],
   },
 ];
 
 export const ENGAGEMENT_BULLETS = [
-  "Monitoring comments, DMs, and community threads across platforms",
-  "Responding to questions in a clear, helpful, human-first brand tone",
-  "Discovering high-intent local prospects via Reddit & Google Business Profiles",
-  "Driving interaction through story polls, Q&A stickers, and pinned prompts",
-  "Turning recurring audience questions directly into next week's content hooks",
-  "Following up on WhatsApp and email replies without sounding automated or pushy",
-  "Tracking saves, shares, and replies as primary signals of real resonance",
+  "Monitoring comments, DMs, and community threads in a helpful brand tone",
+  "Researching local business needs and Reddit discussions before pitching",
+  "Using story polls and Q&A prompts to understand audience questions",
+  "Turning recurring questions into future short-form content hooks",
+  "Practicing clear, non-pushy WhatsApp and email outreach follow-ups",
 ];
 
 export const ADVERTISING_BULLETS = [
-  "Planning product ad concepts around clear problem -> product -> proof arcs",
-  "Producing 9:16 and 16:9 commercial video ads with Google Flow and CapCut",
-  "Structuring campaign setups across Meta Ads Manager and Google Ads",
-  "Defining local and interest-based audience segments for products like RevQR",
-  "Writing scroll-stopping primary text, headlines, and direct CTA variations",
-  "Testing multiple 3-second visual hooks to maximize thumb-stop ratio",
-  "Refining ad creatives and messaging based on click and conversion signals",
+  "Developing self-initiated product ad concepts around problem → product → CTA arcs",
+  "Exploring 9:16 and 16:9 visual concepts using Google Flow, Gemini, and CapCut",
+  "Studying campaign setup structures across Meta Business Suite and Google Ads",
+  "Practicing audience framing and direct, benefit-focused ad copywriting",
+  "Iterating on 3-second visual hooks to make product concepts clearer on mobile feeds",
 ];
 
 export const COPYWRITING_BULLETS = [
-  "Writing punchy, curiosity-driven hooks tailored to platform behavior",
-  "Crafting product launch announcements that highlight benefits over jargon",
-  "Structuring carousel copy for scannability, saves, and shareability",
-  "Adapting brand voice seamlessly from creator channels to B2B outreach",
-  "Pairing strong visual framing with crisp, concise caption CTAs",
-  "Eliminating fluff so every line earns the reader's next second",
-  "Building reusable swipe files of high-performing hooks and angles",
+  "Writing hook-first openings tailored to short-form social behavior",
+  "Crafting product launch captions focused on practical customer benefits",
+  "Structuring scannable carousel slides designed for saves and clarity",
+  "Adapting tone across creator channels, product pages, and direct outreach",
+  "Building an organized swipe file of promotional angles and CTAs",
 ];
 
 export const COPY_SWIPES = [
   {
     id: "revqr",
-    label: "RevQR Product Ad",
+    label: "RevQR Concept Copy",
     handle: "revqr.in",
-    badge: "Local Business Offer",
-    hook: "Your happiest customers leave without reviewing — unless it takes 5 seconds.",
+    badge: "Product Concept · Compliant Copy",
+    hook: "Make it easier for customers to share their honest experience before they walk out.",
     body: [
-      "One tap or scan at the counter. Straight to your Google Review link — no searching, no friction.",
-      "Built for Goa cafés, salons, and clinics that deserve their 5-star reputation online.",
+      "One scan at the counter opens your Google review page directly — no searching, no extra steps.",
+      "Designed to help local cafés, salons, and clinics make customer feedback easier to access.",
     ],
     bullets: [
-      "✨ Custom branded counter standee",
-      "⚡ Instant QR + NFC tap flow",
-      "📈 Turn footfall into Google Maps trust",
+      "• Branded counter QR standee concept",
+      "• Direct access to your Google review link",
+      "• Simple onboarding workflow for local venues",
     ],
-    cta: "DM 'DEMO' or tap WhatsApp to preview your custom standee.",
-    hashtags: "#RevQR #LocalBusinessGrowth #GoogleReviews #GoaBusiness #HospitalityMarketing",
+    cta: "Message on WhatsApp to see a sample counter preview for your business.",
+    hashtags: "#RevQR #CustomerFeedback #LocalBusiness #GoaBusiness #DigitalProduct",
     image: "/marketing/ad-revqr-standee.jpg",
   },
   {
     id: "vastrado",
-    label: "Streetwear Drop",
+    label: "Apparel Launch Concept",
     handle: "pixeon_4k",
-    badge: "Campaign Launch 🚀",
-    hook: "A new drop is here — designed for those who let their silhouette speak first.",
+    badge: "Campaign Copy Concept",
+    hook: "A new drop concept — built around clean silhouettes and everyday comfort.",
     body: [
-      "Heavyweight fits, crisp crimson accents, and pieces built for your everyday rhythm.",
-      "Whether you're shooting late-night reels or stepping out on the weekend, this capsule stands out effortlessly.",
+      "Structured heavyweight fits and minimalist crimson details made for daily wear.",
+      "Written as a sample promotional announcement demonstrating carousel and Reel caption pacing.",
     ],
     bullets: [
-      "✨ Limited small-batch pieces",
-      "🔥 280 GSM structured cotton",
-      "🖤 Made to stay in heavy rotation",
+      "• Sample limited-run launch framing",
+      "• Clear product-detail bullet formatting",
+      "• Direct call-to-action structure",
     ],
-    cta: "Pick your size before the first batch closes.",
-    hashtags: "#NewCollection #StreetwearDrop #VisualDirection #CreativeCampaign #Pixeon4K",
+    cta: "Explore the lookbook before the capsule window closes.",
+    hashtags: "#CreativeCopywriting #VisualDirection #SocialMediaCreative #Pixeon4K",
     image: "/marketing/ad-streetwear-drop.jpg",
   },
   {
     id: "nocredit",
-    label: "YouTube Packaging",
+    label: "YouTube Packaging Hook",
     handle: "NoCreditAI",
-    badge: "Creator Hook",
-    hook: "Most creators spend 8 hours editing a video nobody clicks. Fix the first 10%.",
+    badge: "Creator Workflow",
+    hook: "Before opening the timeline, lock the title curiosity gap and first 15 seconds.",
     body: [
-      "Before touching the timeline, lock the title curiosity gap, thumbnail contrast, and first-15-second payoff.",
-      "Inside this breakdown: how I map topic outliers before filming a single frame.",
+      "Packaging starts with outlier topic validation and a clear promise in the title and thumbnail.",
+      "Demonstrates how technical research tools support creator content planning.",
     ],
     bullets: [
-      "🎯 GapTuber outlier topic validation",
-      "🎬 VisioScript hook & retention structure",
-      "📊 Built for higher CTR & watch time",
+      "• Topic research with GapTuber",
+      "• Outline & hook pacing via VisioScript",
+      "• YouTube Studio SEO & retention focus",
     ],
-    cta: "Save this framework for your next upload.",
-    hashtags: "#YouTubeStrategy #ContentCreation #NoCreditAI #VideoPackaging #CreatorWorkflow",
+    cta: "Save this packaging checklist for your next upload.",
+    hashtags: "#YouTubeSEO #ContentPlanning #NoCreditAI #CreatorWorkflow",
     image: "/marketing/creator-content.png",
   },
 ];
 
 export const LEVERAGING_AI_BULLETS = [
-  "Using Gemini & ChatGPT to accelerate topic ideation and angle variations",
-  "Generating commercial product ad shots and motion scenes with Google Flow",
+  "Using Gemini & ChatGPT for topic ideation, hook variations, and outline drafts",
+  "Generating commercial product video concepts and motion shots with Google Flow",
   "Designing cohesive brand poster carousels with AI-assisted visual direction",
-  "Drafting A/B hook and caption frameworks in seconds, then editing by hand",
-  "Building custom tools like GapTuber (YouTube intelligence) & VisioScript",
-  "Automating email lead-generation and structured prospect follow-up (AurionStack)",
-  "Keeping human taste, pacing, and brand clarity in final creative control",
+  "Building GapTuber (YouTube research) & VisioScript (scripting workflow) prototypes",
+  "Experimenting with email outreach workflows and prospect organization (AurionStack)",
+  "Applying human editing, pacing, and fact-checking to every AI-assisted draft",
 ];
 
 export const AI_POSTER_SLIDES = [
   {
     page: "01",
     headline: "STRUGGLING WITH CONTENT IDEAS?",
-    sub: "A repeatable creator & brand system beats staring at a blank doc.",
+    sub: "A repeatable research and planning system beats staring at a blank page.",
     note: "Swipe for the 4-part workflow →",
   },
   {
     page: "02",
-    headline: "THE PROBLEM ISN'T LACK OF IDEAS",
-    sub: "It's waiting for random inspiration instead of running audience & outlier research.",
+    headline: "RESEARCH BEFORE YOU SCRIPT",
+    sub: "Use audience questions, competitor topics, and YouTube outlier patterns to pick strong angles.",
     note: "GapTuber + Reddit listening",
   },
   {
     page: "03",
-    headline: "YOUR AUDIENCE GIVES YOU HOOKS DAILY",
-    sub: "Every comment, FAQ, and WhatsApp objection from prospects is a high-intent Reel or post.",
-    note: "RevQR + Instagram DMs",
+    headline: "TURN FAQS INTO SHORT REELS",
+    sub: "Every common customer question or comment can become a concise 20-second visual post.",
+    note: "Content ideation habit",
   },
   {
     page: "04",
-    headline: "PACKAGE VISUALS FOR THE SCROLL",
-    sub: "Use Google Flow + Canva + CapCut to turn one product angle into 3-second thumb-stoppers.",
-    note: "9:16 Reels · 16:9 Ads",
+    headline: "AI SPEEDS UP CONCEPTING",
+    sub: "Use Google Flow, Gemini, Canva, and CapCut to prototype visuals faster — then refine by hand.",
+    note: "9:16 Reels · Concept Ads",
   },
   {
     page: "05",
-    headline: "NEVER RUN OUT OF IDEAS AGAIN.",
-    sub: "Save this workflow — or message @pixeon_4k / Samir to build your content & ad pipeline.",
-    note: "Built by Samir Manigar",
+    headline: "CONSISTENCY BUILDS MOMENTUM.",
+    sub: "Explore more content workflows and product ad concepts on @pixeon_4k and buildwithsamir.dev.",
+    note: "Samir Ahmad Manigar",
+  },
+];
+
+export interface RealVideoShowcase {
+  id: string;
+  title: string;
+  subtitle: string;
+  classification: string;
+  myContribution: string;
+  editorCredit: string;
+  unofficialDisclaimer?: string;
+  category: "product-ad" | "creator-edit";
+  driveFileId: string;
+  drivePreviewUrl: string;
+  driveViewUrl: string;
+  posterSrc: string;
+  duration: string;
+  aspect: "9:16";
+  tools: string[];
+  highlights: string[];
+  description: string;
+}
+
+export const REAL_PRODUCT_ADS: RealVideoShowcase[] = [
+  {
+    id: "bal-dafrique",
+    title: "Byredo Bal D'Afrique — Fragrance in Motion",
+    subtitle: "Independent Product Ad Concept · 9:16",
+    classification: "AI-Assisted Commercial Concept",
+    myContribution:
+      "Concept direction, visual prompt sequencing, pacing structure, and music/edit assembly.",
+    editorCredit: "Self-initiated AI video concept (Google Flow + post-assembly)",
+    unofficialDisclaimer:
+      "Unofficial, self-initiated concept created for portfolio demonstration — not a commissioned Byredo advertisement and implies no brand endorsement.",
+    category: "product-ad",
+    driveFileId: "1LfKnwnAgGx0v9xwqViYwrwVFqECM5EzF",
+    drivePreviewUrl: "https://drive.google.com/file/d/1LfKnwnAgGx0v9xwqViYwrwVFqECM5EzF/preview",
+    driveViewUrl: "https://drive.google.com/file/d/1LfKnwnAgGx0v9xwqViYwrwVFqECM5EzF/view",
+    posterSrc: "/marketing/posters/bal-dafrique.jpg",
+    duration: "0:30",
+    aspect: "9:16",
+    tools: ["Google Flow", "CapCut", "Clipchamp", "Concept Direction"],
+    highlights: [
+      "Botanical garden reveal transitioning into golden mist",
+      "Macro blackcurrant nectar drip & butterfly sequence",
+      "Atomizer spray shot & clean concept film end-card",
+    ],
+    description:
+      "Self-initiated 9:16 fragrance commercial concept demonstrating sensory visual direction, shot transitions, and luxury packshot pacing.",
+  },
+  {
+    id: "dual-vision",
+    title: "Dual Vision Eyewear — Architectural Lookbook",
+    subtitle: "Independent Product Ad Concept · 9:16",
+    classification: "AI-Assisted Commercial Concept",
+    myContribution:
+      "Creative direction, shot sequence planning, contrast pacing, and audio synchronization.",
+    editorCredit: "Self-initiated AI video concept (Google Flow + post-assembly)",
+    unofficialDisclaimer:
+      "Unofficial, self-initiated concept created for portfolio demonstration — not a commissioned brand campaign.",
+    category: "product-ad",
+    driveFileId: "17A31gV2OAgxfoF7rQdsDJmk09KfgxaKR",
+    drivePreviewUrl: "https://drive.google.com/file/d/17A31gV2OAgxfoF7rQdsDJmk09KfgxaKR/preview",
+    driveViewUrl: "https://drive.google.com/file/d/17A31gV2OAgxfoF7rQdsDJmk09KfgxaKR/view",
+    posterSrc: "/marketing/posters/dual-vision.jpg",
+    duration: "0:20",
+    aspect: "9:16",
+    tools: ["Google Flow", "CapCut", "Clipchamp", "Visual Direction"],
+    highlights: [
+      "Monochrome architectural glass & concrete pedestal staging",
+      "Macro hinge & metallic frame detail sweeps",
+      "Editorial portrait cuts leading to 'See Beyond' end-card",
+    ],
+    description:
+      "Self-initiated minimalist eyewear commercial concept contrasting dark sunglasses and silver optical frames with clean architectural lighting.",
+  },
+  {
+    id: "aeon-watch",
+    title: "AEON Prestige 41 — Luxury Timepiece Film",
+    subtitle: "Independent Product Ad Concept · 9:16",
+    classification: "AI-Assisted Commercial Concept",
+    myContribution:
+      "Creative concepting, macro-to-lifestyle shot progression, and beat-matched edit timing.",
+    editorCredit: "Self-initiated AI video concept (Google Flow + post-assembly)",
+    unofficialDisclaimer:
+      "Unofficial, self-initiated concept created for portfolio demonstration — not a commissioned brand advertisement.",
+    category: "product-ad",
+    driveFileId: "11vQ-makXgGUBCvD6iX8VO8b0KjJqlkak",
+    drivePreviewUrl: "https://drive.google.com/file/d/11vQ-makXgGUBCvD6iX8VO8b0KjJqlkak/preview",
+    driveViewUrl: "https://drive.google.com/file/d/11vQ-makXgGUBCvD6iX8VO8b0KjJqlkak/view",
+    posterSrc: "/marketing/posters/aeon-watch.jpg",
+    duration: "0:30",
+    aspect: "9:16",
+    tools: ["Google Flow", "CapCut", "Clipchamp", "Pacing"],
+    highlights: [
+      "Sunburst dial, fluted crown & two-tone bracelet macro sweeps",
+      "Exhibition caseback mechanical movement reveal",
+      "Wrist wearability cut & spotlight pedestal finish",
+    ],
+    description:
+      "Self-initiated timepiece commercial concept built to highlight product craftsmanship, detail framing, and short-form ad structure.",
+  },
+];
+
+export const REAL_CREATOR_EDITS: RealVideoShowcase[] = [
+  {
+    id: "motion-design-reel",
+    title: "Motion Design — Retention & Proof Overlays",
+    subtitle: "Creator Reel Editing · 9:16",
+    classification: "Creator Reel Editing / Production Collaboration",
+    myContribution:
+      "Creative direction, retention-hook review, and short-form formatting study for social feeds.",
+    editorCredit: "Edited in collaboration with an external motion-design video editor",
+    category: "creator-edit",
+    driveFileId: "18SWAMv8ROY_dMQRxwbqch54nfGISlW2_",
+    drivePreviewUrl: "https://drive.google.com/file/d/18SWAMv8ROY_dMQRxwbqch54nfGISlW2_/preview",
+    driveViewUrl: "https://drive.google.com/file/d/18SWAMv8ROY_dMQRxwbqch54nfGISlW2_/view",
+    posterSrc: "/marketing/posters/motion-design-reel.jpg",
+    duration: "0:37",
+    aspect: "9:16",
+    tools: ["Creative Direction", "Motion Overlays", "Kinetic Type", "Retention Study"],
+    highlights: [
+      "Floating notification stacks & composited motion callouts",
+      "Multi-panel B-roll grid transitions",
+      "Highlighted kinetic captions timed to spoken hooks",
+    ],
+    description:
+      "Short-form creator Reel production demonstrating retention-focused motion overlays, callout pacing, and kinetic typography.",
+  },
+  {
+    id: "meta-ads-creator-reel",
+    title: "Meta Ads Breakdown — UI & 3D Compositing",
+    subtitle: "Creator Reel Editing · 9:16",
+    classification: "Creator Reel Editing / Video Production Collaboration",
+    myContribution:
+      "Creative review, educational hook framing, and multi-format social presentation analysis.",
+    editorCredit: "Edited in collaboration with an external video editor",
+    category: "creator-edit",
+    driveFileId: "1jrGs_TgcBh9EI4XZi77CiU4MpearjFX8",
+    drivePreviewUrl: "https://drive.google.com/file/d/1jrGs_TgcBh9EI4XZi77CiU4MpearjFX8/preview",
+    driveViewUrl: "https://drive.google.com/file/d/1jrGs_TgcBh9EI4XZi77CiU4MpearjFX8/view",
+    posterSrc: "/marketing/posters/meta-ads-creator-reel.jpg",
+    duration: "0:50",
+    aspect: "9:16",
+    tools: ["Creative Direction", "Screen UI Motion", "3D Assets", "Reels Format"],
+    highlights: [
+      "Icon compositing & object transitions synced to narration",
+      "Animated UI screen-capture walkthroughs",
+      "Placement visual mockups across Feed, Stories & WhatsApp",
+    ],
+    description:
+      "Bilingual educational Reel demonstrating how visual UI animations and 3D compositing clarify marketing topics.",
+  },
+  {
+    id: "study-storytelling-reel",
+    title: "Creator Storytelling — Pacing & Diagram Cuts",
+    subtitle: "Creator Reel Editing · 9:16",
+    classification: "Creator Reel Editing / Video Production Collaboration",
+    myContribution:
+      "Narrative pacing analysis, B-roll rhythm curation, and short-form retention study.",
+    editorCredit: "Edited in collaboration with an external video editor",
+    category: "creator-edit",
+    driveFileId: "1WUjixrSw_UEcZtkS1hOZGOqG40qi77ca",
+    drivePreviewUrl: "https://drive.google.com/file/d/1WUjixrSw_UEcZtkS1hOZGOqG40qi77ca/preview",
+    driveViewUrl: "https://drive.google.com/file/d/1WUjixrSw_UEcZtkS1hOZGOqG40qi77ca/view",
+    posterSrc: "/marketing/posters/study-storytelling-reel.jpg",
+    duration: "0:55",
+    aspect: "9:16",
+    tools: ["Creative Direction", "B-Roll Pacing", "Diagram Cuts", "Captions"],
+    highlights: [
+      "Textured gradient typography slides & whip transitions",
+      "Pattern-interrupt B-roll cutaways to sustain attention",
+      "Custom animated diagram explainer insert",
+    ],
+    description:
+      "Story-driven educational Reel demonstrating tight rhythm, clear caption readability, and visual metaphor cutaways.",
   },
 ];
 
@@ -422,6 +609,7 @@ export interface VideoAdProject {
   id: string;
   title: string;
   brand: string;
+  statusLabel: string;
   category: "product-ad" | "reels" | "youtube";
   format: "9:16" | "16:9";
   duration: string;
@@ -442,60 +630,63 @@ export interface VideoAdProject {
 export const VIDEO_AD_PROJECTS: VideoAdProject[] = [
   {
     id: "revqr-cafe-reel",
-    title: "5-Second Table Review Funnel",
-    brand: "RevQR · Local Hospitality Ad",
+    title: "Counter QR Review Access Concept",
+    brand: "RevQR · Independent Product Concept",
+    statusLabel: "Independent Product Ad Concept",
     category: "product-ad",
     format: "9:16",
     duration: "0:18",
     tools: ["Google Flow", "CapCut", "Canva", "WhatsApp Demo"],
-    hook: "Customers love your coffee — so why aren't they leaving Google reviews?",
+    hook: "Make it easier for customers to share their honest experience before leaving.",
     objective:
-      "Product launch Reel & WhatsApp outreach demo targeting cafés and restaurants in Goa.",
+      "Product-demo Reel concept & outreach visual designed to explain RevQR clearly to local cafés and hospitality venues.",
     coverImage: "/marketing/ad-revqr-standee.jpg",
     scenes: [
       {
         time: "0:00 – 0:04",
         beat: "Hook",
         visual:
-          "Tight macro shot of espresso + acrylic RevQR standee on sunlit travertine counter.",
-        overlayText: "90% of happy guests never leave a review.",
+          "Tight macro shot of espresso + acrylic RevQR counter standee on sunlit travertine surface.",
+        overlayText: "Make customer feedback easier to access.",
         image: "/marketing/ad-revqr-standee.jpg",
       },
       {
         time: "0:04 – 0:11",
         beat: "Product Demo",
-        visual: "Smartphone taps NFC / scans QR on counter standee — instant 5-star prompt opens.",
-        overlayText: "1 tap. 5 seconds. Straight to your Google Maps.",
+        visual: "Smartphone scans counter QR / taps NFC — opens the Google review page directly.",
+        overlayText: "Scan to leave a Google review.",
         image: "/marketing/local-outreach.png",
       },
       {
         time: "0:11 – 0:18",
         beat: "CTA",
-        visual: "Clean red-and-cream brand card with custom café QR preview.",
-        overlayText: "Get a custom RevQR standee for your tables.",
+        visual: "Clean red-and-cream brand card showing a sample local venue counter standee.",
+        overlayText: "Make it easier for customers to share their honest experience.",
         image: "/marketing/ad-revqr-standee.jpg",
       },
     ],
     copyCaption:
-      "Most local cafés rely on awkward follow-ups for reviews. RevQR puts the link right beside the espresso cup. Built and pitched directly to local businesses via WhatsApp & GBP research.",
+      "Many local guests forget to leave feedback once they walk out. RevQR places a direct, easy-to-scan Google review link right at the counter—no selective gating or extra searching.",
   },
   {
     id: "amber-serum-flow",
     title: "Botanical Serum — Liquid Motion Commercial",
-    brand: "D2C Skincare Concept · AI Product Ad",
+    brand: "D2C Skincare Concept · Self-Initiated",
+    statusLabel: "AI-Assisted Commercial Concept",
     category: "product-ad",
     format: "9:16",
     duration: "0:15",
     tools: ["Google Flow", "Gemini", "CapCut", "Sound Design"],
-    hook: "Zero-budget studio commercial look built entirely with AI video direction.",
-    objective: "Demonstrates high-end D2C product commercial pacing for beauty & lifestyle brands.",
+    hook: "Zero-studio commercial concept exploring lighting, droplets, and product framing.",
+    objective:
+      "Unofficial, self-initiated concept demonstrating D2C visual direction for beauty and lifestyle feeds.",
     coverImage: "/marketing/ad-skincare-flow.jpg",
     scenes: [
       {
         time: "0:00 – 0:04",
         beat: "Visual Hook",
         visual: "Amber glass dropper bottle suspended in mid-air with slow-motion water droplets.",
-        overlayText: "Studio-grade product ads. Built in hours.",
+        overlayText: "AI-assisted product concept direction.",
         image: "/marketing/ad-skincare-flow.jpg",
       },
       {
@@ -503,111 +694,114 @@ export const VIDEO_AD_PROJECTS: VideoAdProject[] = [
         beat: "Texture & Mood",
         visual:
           "Stone plinth lighting shift from warm sunlight to dramatic crimson studio rim light.",
-        overlayText: "Clean framing · Rhythmic cuts · Scroll-stop light",
+        overlayText: "Clean framing · Rhythmic cuts · Studio light",
         image: "/marketing/social-creative.png",
       },
       {
         time: "0:10 – 0:15",
         beat: "Brand End-Card",
         visual: "Centered hero packshot with minimal typography lockup.",
-        overlayText: "Shop the ritual.",
+        overlayText: "Unofficial concept showcase.",
         image: "/marketing/ad-skincare-flow.jpg",
       },
     ],
     copyCaption:
-      "Showcasing how AI video generation (Google Flow) paired with deliberate CapCut sound pacing gives small D2C brands flagship-level product ads without a studio crew.",
+      "Demonstrates how Google Flow and CapCut pacing allow small teams to prototype polished D2C visual concepts before investing in a physical studio shoot.",
   },
   {
     id: "apex-audio-launch",
     title: "Obsidian Studio Audio — Hardware Launch Film",
-    brand: "Tech Hardware Concept · 16:9 Commercial",
+    brand: "Tech Hardware Concept · 16:9",
+    statusLabel: "Independent Product Ad Concept",
     category: "product-ad",
     format: "16:9",
     duration: "0:24",
-    tools: ["Google Flow", "CapCut", "YouTube Ads", "Premiere/Timeline"],
-    hook: "Dramatic crimson volumetric lighting reveal for tech & creator gear.",
-    objective: "Widescreen YouTube pre-roll & landing-page hero ad concept.",
+    tools: ["Google Flow", "CapCut", "Clipchamp", "Concept Direction"],
+    hook: "Dramatic crimson volumetric lighting reveal for creator & audio gear.",
+    objective: "Self-initiated widescreen 16:9 commercial storyboard for YouTube or hero banners.",
     coverImage: "/marketing/ad-tech-gadget.jpg",
     scenes: [
       {
         time: "0:00 – 0:06",
         beat: "Silhouette Reveal",
         visual: "Matte black studio headphones emerging from crimson light beam.",
-        overlayText: "Hear every cut before you publish.",
+        overlayText: "Hear every cut clearly.",
         image: "/marketing/ad-tech-gadget.jpg",
       },
       {
         time: "0:06 – 0:16",
         beat: "Creator Workflow",
-        visual: "Cut to editing desk: laptop audio timeline, tablet storyboard, studio mic.",
-        overlayText: "Built for editors, founders, and late-night builders.",
+        visual: "Cut to editing desk: laptop audio timeline, tablet storyboard, studio camera.",
+        overlayText: "Built for editors and modern creators.",
         image: "/marketing/creator-content.png",
       },
       {
         time: "0:16 – 0:24",
-        beat: "Launch Offer",
+        beat: "End-Card",
         visual: "Crisp product hero shot on dark obsidian surface.",
-        overlayText: "Pre-order Launch Edition →",
+        overlayText: "Product launch concept →",
         image: "/marketing/ad-tech-gadget.jpg",
       },
     ],
     copyCaption:
-      "A 16:9 widescreen launch ad designed for YouTube pre-roll and hero sections, pairing crimson volumetric keyframes with creator-desk lifestyle cuts.",
+      "A 16:9 widescreen concept pairing crimson volumetric keyframes with creator-desk lifestyle cuts.",
   },
   {
     id: "vastrado-drop-reel",
-    title: "Capsule 04 — Streetwear Drop Teaser",
-    brand: "Fashion & Apparel · Meta Reels Ad",
+    title: "Capsule 04 — Apparel Drop Teaser",
+    brand: "Fashion Concept · 9:16 Reels",
+    statusLabel: "Proposed Campaign Strategy",
     category: "reels",
     format: "9:16",
     duration: "0:14",
-    tools: ["CapCut", "Canva", "Meta Ads Manager", "Copywriting"],
-    hook: "Fast-cut fabric textures and bold kinetic typography for fashion drops.",
-    objective: "Paid Meta Reels & Instagram Stories campaign teaser for limited streetwear drops.",
+    tools: ["CapCut", "Canva", "Copywriting", "Storyboarding"],
+    hook: "Fast-cut fabric textures and bold kinetic typography for apparel drops.",
+    objective: "Sample short-form teaser structure demonstrating Reels & Stories pacing.",
     coverImage: "/marketing/ad-streetwear-drop.jpg",
     scenes: [
       {
         time: "0:00 – 0:04",
         beat: "Pattern Interrupt",
         visual: "High-contrast crimson spotlight hitting heavyweight black cotton texture.",
-        overlayText: "CAPSULE 04 // LIMITED RUN",
+        overlayText: "CAPSULE 04 // CONCEPT",
         image: "/marketing/ad-streetwear-drop.jpg",
       },
       {
         time: "0:04 – 0:10",
         beat: "Lookbook Cuts",
-        visual: "Rapid 0.6s beat-synced cuts across cap, packaging box, and color swatches.",
-        overlayText: "Built to move with your everyday rhythm.",
+        visual: "Rapid cuts across cap, rigid packaging box, and color swatches.",
+        overlayText: "Clean details. Everyday rhythm.",
         image: "/marketing/planning-workflow.png",
       },
       {
         time: "0:10 – 0:14",
-        beat: "Drop Countdown",
-        visual: "Clean dark frame with direct swipe-up / shop CTA.",
-        overlayText: "Claim your piece before it's gone.",
+        beat: "Drop End-Card",
+        visual: "Clean dark frame with direct call-to-action placeholder.",
+        overlayText: "Explore the capsule lookbook.",
         image: "/marketing/ad-streetwear-drop.jpg",
       },
     ],
     copyCaption:
-      "Paired with the dark Instagram caption format from Section 5 — designed for Meta Stories & Reels placements with beat-matched pacing.",
+      "Paired with the dark Instagram caption format on the main page — sample creative structure for social launch announcements.",
   },
   {
     id: "nocredit-yt-packaging",
     title: "YouTube Channel Packaging & Retention Workflow",
     brand: "@NoCreditAI & @KuroRep",
+    statusLabel: "Completed Workflow",
     category: "youtube",
     format: "16:9",
-    duration: "Long-Form",
+    duration: "Workflow",
     tools: ["YouTube Studio", "GapTuber", "VisioScript", "CapCut"],
-    hook: "Every upload starts with outlier research, thumbnail contrast, and a 15-second hook.",
-    objective: "End-to-end YouTube growth system combining AI scripting and packaging.",
+    hook: "Every upload starts with outlier research, thumbnail contrast, and a clear opening hook.",
+    objective: "End-to-end creator workflow combining research tooling with YouTube SEO packaging.",
     coverImage: "/marketing/creator-content.png",
     scenes: [
       {
         time: "Stage 01",
         beat: "Outlier Research",
-        visual: "GapTuber competitor scan identifying high-velocity topic gaps.",
-        overlayText: "Validate demand before scripting.",
+        visual: "GapTuber competitor scan identifying topic gaps before scripting.",
+        overlayText: "Research demand before recording.",
         image: "/marketing/planning-workflow.png",
       },
       {
@@ -626,148 +820,98 @@ export const VIDEO_AD_PROJECTS: VideoAdProject[] = [
       },
     ],
     copyCaption:
-      "How Samir runs @NoCreditAI and @KuroRep: pairing computer science tooling (GapTuber, VisioScript) with creator storytelling and YouTube Studio optimization.",
+      "How @NoCreditAI and @KuroRep combine technical tooling (GapTuber, VisioScript) with YouTube Studio optimization.",
   },
 ];
 
-export interface RealVideoShowcase {
+export interface CampaignProjectRecord {
   id: string;
-  title: string;
-  subtitle: string;
-  category: "product-ad" | "creator-edit";
-  driveFileId: string;
-  drivePreviewUrl: string;
-  driveViewUrl: string;
-  posterSrc: string;
-  duration: string;
-  aspect: "9:16";
-  tools: string[];
-  highlights: string[];
-  description: string;
+  name: string;
+  statusBadge:
+    "Completed Work" | "Outreach Experiment" | "Proposed Campaign Strategy" | "Product Concept";
+  overview: string;
+  objective: string;
+  targetAudience: string;
+  problemAddressed: string;
+  myContribution: string;
+  execution: string;
+  toolsUsed: string[];
+  outcome: string;
 }
 
-export const REAL_PRODUCT_ADS: RealVideoShowcase[] = [
+export const CAMPAIGN_PROJECTS: CampaignProjectRecord[] = [
   {
-    id: "bal-dafrique",
-    title: "Byredo Bal D'Afrique — Fragrance in Motion",
-    subtitle: "Luxury Fragrance Commercial · 9:16",
-    category: "product-ad",
-    driveFileId: "1LfKnwnAgGx0v9xwqViYwrwVFqECM5EzF",
-    drivePreviewUrl: "https://drive.google.com/file/d/1LfKnwnAgGx0v9xwqViYwrwVFqECM5EzF/preview",
-    driveViewUrl: "https://drive.google.com/file/d/1LfKnwnAgGx0v9xwqViYwrwVFqECM5EzF/view",
-    posterSrc: "/marketing/posters/bal-dafrique.jpg",
-    duration: "0:30",
-    aspect: "9:16",
-    tools: ["Google Flow", "CapCut", "Clipchamp", "Sound Design"],
-    highlights: [
-      "Botanical garden reveal with violet petals & mist transition",
-      "Macro blackcurrant nectar drip & live butterfly landing",
-      "Golden atomizer mist spray + luxury concept end-card",
-    ],
-    description:
-      "Sensory 9:16 luxury perfume product ad built with smooth macro-to-nature transitions, beat-synced audio, and editorial packshot pacing.",
+    id: "revqr",
+    name: "RevQR — Local Business Review Access & Outreach",
+    statusBadge: "Outreach Experiment",
+    overview:
+      "Independent digital product and promotion project centered on a QR-based Google review access workflow for local businesses.",
+    objective:
+      "Test clear product positioning and local outreach workflows to explain how counter QR standees make Google reviews easier for customers to access.",
+    targetAudience:
+      "Local cafés, restaurants, salons, and clinics in Goa with steady walk-in footfall.",
+    problemAddressed:
+      "Customers often intend to leave honest feedback after a visit but forget once they leave due to multi-step search friction.",
+    myContribution:
+      "Researched local businesses via Google Business Profiles, reviewed Reddit small-business threads, created promotional mockups and short-form ad concepts, and conducted targeted WhatsApp outreach.",
+    execution:
+      "Built compliant visual previews (/marketing/ad-revqr-standee.jpg), prepared sample counter standee concepts, and drafted concise WhatsApp introduction messages focused on easy review access.",
+    toolsUsed: ["Google Business Profile", "Reddit Research", "WhatsApp", "Canva", "Google Flow"],
+    outcome: "Outcome metrics not independently measured or available.",
   },
   {
-    id: "dual-vision",
-    title: "Dual Vision Eyewear — Architectural Lookbook",
-    subtitle: "Minimalist Eyewear Product Ad · 9:16",
-    category: "product-ad",
-    driveFileId: "17A31gV2OAgxfoF7rQdsDJmk09KfgxaKR",
-    drivePreviewUrl: "https://drive.google.com/file/d/17A31gV2OAgxfoF7rQdsDJmk09KfgxaKR/preview",
-    driveViewUrl: "https://drive.google.com/file/d/17A31gV2OAgxfoF7rQdsDJmk09KfgxaKR/view",
-    posterSrc: "/marketing/posters/dual-vision.jpg",
-    duration: "0:20",
-    aspect: "9:16",
-    tools: ["Google Flow", "CapCut", "Clipchamp", "Color Grading"],
-    highlights: [
-      "Monochrome architectural glass & concrete pedestal staging",
-      "Ultra-tight hinge & metallic frame macro detail sweeps",
-      "Editorial model lifestyle cuts leading to 'See Beyond' end-card",
-    ],
-    description:
-      "High-contrast luxury eyewear ad balancing dark polarized sunglasses and silver optical frames with clean architectural lighting.",
+    id: "aurionstack",
+    name: "AurionStack — Email Outreach & Lead-Gen Workflows",
+    statusBadge: "Outreach Experiment",
+    overview:
+      "Independent digital product and automation experiment exploring structured prospect research and email-based follow-up workflows.",
+    objective:
+      "Organize prospect lists cleanly, test personalized outreach drafts, and track follow-up sequences without losing context.",
+    targetAudience:
+      "Small businesses and digital product teams open to web and automation support.",
+    problemAddressed:
+      "Manual outreach across spreadsheets quickly becomes disorganized, leading to missed follow-ups and inconsistent messaging.",
+    myContribution:
+      "Configured email-based lead-generation automation workflows, organized prospect data, drafted outreach copy variations, and translated technical features into plain-language explanations.",
+    execution:
+      "Combined database-backed prospect tracking with structured 3-step email follow-up drafts and clear response-status labels.",
+    toolsUsed: ["Email Automation Workflows", "Supabase / Sheets", "ChatGPT", "Gemini"],
+    outcome: "Outcome metrics not independently measured or available.",
   },
   {
-    id: "aeon-watch",
-    title: "AEON Prestige 41 — Luxury Timepiece Film",
-    subtitle: "Horology Commercial Ad · 9:16",
-    category: "product-ad",
-    driveFileId: "11vQ-makXgGUBCvD6iX8VO8b0KjJqlkak",
-    drivePreviewUrl: "https://drive.google.com/file/d/11vQ-makXgGUBCvD6iX8VO8b0KjJqlkak/preview",
-    driveViewUrl: "https://drive.google.com/file/d/11vQ-makXgGUBCvD6iX8VO8b0KjJqlkak/view",
-    posterSrc: "/marketing/posters/aeon-watch.jpg",
-    duration: "0:30",
-    aspect: "9:16",
-    tools: ["Google Flow", "CapCut", "Clipchamp", "Motion Pacing"],
-    highlights: [
-      "Sunburst champagne dial, fluted crown & two-tone bracelet macros",
-      "Sapphire exhibition caseback revealing automatic rotor movement",
-      "Tailored wrist wearability cut & spotlight hero pedestal finish",
-    ],
-    description:
-      "Flagship watch commercial highlighting craftsmanship, mechanical movement, and lifestyle wearability for paid Reels and Shorts.",
-  },
-];
-
-export const REAL_CREATOR_EDITS: RealVideoShowcase[] = [
-  {
-    id: "motion-design-reel",
-    title: "Motion Design — Retention & Proof Overlays",
-    subtitle: "Edited Creator Reel · 9:16",
-    category: "creator-edit",
-    driveFileId: "18SWAMv8ROY_dMQRxwbqch54nfGISlW2_",
-    drivePreviewUrl: "https://drive.google.com/file/d/18SWAMv8ROY_dMQRxwbqch54nfGISlW2_/preview",
-    driveViewUrl: "https://drive.google.com/file/d/18SWAMv8ROY_dMQRxwbqch54nfGISlW2_/view",
-    posterSrc: "/marketing/posters/motion-design-reel.jpg",
-    duration: "0:37",
-    aspect: "9:16",
-    tools: ["CapCut", "Clipchamp", "Motion Overlays", "Kinetic Type"],
-    highlights: [
-      "3D floating payment notifications & falling cash compositing",
-      "ACH transfer UI overlays synced to spoken numbers",
-      "Multi-panel B-roll grid reveal & highlighted kinetic captions",
-    ],
-    description:
-      "High-retention talking-head motion edit engineered to hold watch time with custom UI overlays, callout masks, and kinetic text highlights.",
+    id: "gaptuber",
+    name: "GapTuber — YouTube Market-Intelligence App",
+    statusBadge: "Completed Work",
+    overview:
+      "Independent software-meets-marketing tool built to help creators spot content gaps, outlier topics, and channel positioning opportunities on YouTube.",
+    objective:
+      "Accelerate competitor and topic research so creators validate video ideas before investing hours into production.",
+    targetAudience: "Independent YouTube creators, channel strategists, and digital content teams.",
+    problemAddressed:
+      "Creators frequently guess video topics without comparing competitor performance baselines or audience demand signals.",
+    myContribution:
+      "Designed the research workflow, built the web interface and data-analysis pipeline, and applied the insights directly to @NoCreditAI and @KuroRep content planning.",
+    execution:
+      "Paired public YouTube Data API observations with AI-assisted topic synthesis to surface repeatable content angles.",
+    toolsUsed: ["YouTube Studio", "YouTube Data APIs", "Next.js", "LLM Integration"],
+    outcome: "Outcome metrics not independently measured or available.",
   },
   {
-    id: "meta-ads-creator-reel",
-    title: "Meta Ads Breakdown — UI & 3D Compositing",
-    subtitle: "Educational Creator Reel · 9:16",
-    category: "creator-edit",
-    driveFileId: "1jrGs_TgcBh9EI4XZi77CiU4MpearjFX8",
-    drivePreviewUrl: "https://drive.google.com/file/d/1jrGs_TgcBh9EI4XZi77CiU4MpearjFX8/preview",
-    driveViewUrl: "https://drive.google.com/file/d/1jrGs_TgcBh9EI4XZi77CiU4MpearjFX8/view",
-    posterSrc: "/marketing/posters/meta-ads-creator-reel.jpg",
-    duration: "0:50",
-    aspect: "9:16",
-    tools: ["CapCut", "Clipchamp", "Screen Motion UI", "3D Assets"],
-    highlights: [
-      "3D Meta icon morphs, flying cash bag & coffee splash cut",
-      "Animated Meta AI Ad Generator screen-capture walkthrough",
-      "Interactive Facebook Feed, IG Story & WhatsApp ad previews",
-    ],
-    description:
-      "Bilingual Meta Ads explainer Reel combining 3D floating icons, live software UI pans, and real ad placement mockups.",
-  },
-  {
-    id: "study-storytelling-reel",
-    title: "Creator Storytelling — Pacing & Diagram Cuts",
-    subtitle: "Fast-Cut Creator Reel · 9:16",
-    category: "creator-edit",
-    driveFileId: "1WUjixrSw_UEcZtkS1hOZGOqG40qi77ca",
-    drivePreviewUrl: "https://drive.google.com/file/d/1WUjixrSw_UEcZtkS1hOZGOqG40qi77ca/preview",
-    driveViewUrl: "https://drive.google.com/file/d/1WUjixrSw_UEcZtkS1hOZGOqG40qi77ca/view",
-    posterSrc: "/marketing/posters/study-storytelling-reel.jpg",
-    duration: "0:55",
-    aspect: "9:16",
-    tools: ["CapCut", "Clipchamp", "B-Roll Pacing", "Captions"],
-    highlights: [
-      "Textured gradient typography slides & snappy whip transitions",
-      "Study & exam B-roll intercut with comedic timing pattern interrupt",
-      "Custom animated biology cell diagram ('Powerhouse of the Cells')",
-    ],
-    description:
-      "Story-driven educational Reel edited for rhythm, clean caption readability, and visual metaphor cutaways.",
+    id: "visioscript",
+    name: "VisioScript — Video Scripting & Packaging Workflow",
+    statusBadge: "Completed Work",
+    overview:
+      "AI-assisted scripting and outline tool designed to turn raw topic research into structured video hooks, talking points, and production checklists.",
+    objective:
+      "Standardize pre-production planning so long-form YouTube videos and short-form Reels launch consistently.",
+    targetAudience: "YouTube creators and social media video teams.",
+    problemAddressed:
+      "Inconsistent hooks and unstructured outlines reduce clarity and slow down regular publishing schedules.",
+    myContribution:
+      "Created the scripting workflow structure, hook-to-payoff outline templates, and integrated it into personal creator channel production.",
+    execution:
+      "Built a web workflow linking topic briefs to structured script sections and YouTube SEO packaging notes.",
+    toolsUsed: ["Next.js", "Firebase", "Gemini", "YouTube Studio"],
+    outcome: "Outcome metrics not independently measured or available.",
   },
 ];

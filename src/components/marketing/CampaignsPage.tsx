@@ -1,50 +1,41 @@
 import { useState } from "react";
 import { Link } from "@tanstack/react-router";
-import {
-  ArrowLeft,
-  ArrowUpRight,
-  Compass,
-  Film,
-  Mail,
-  MessageCircle,
-  Search,
-  Send,
-  Workflow,
-} from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Film, Mail, Workflow } from "lucide-react";
+import { CAMPAIGN_PROJECTS, MARKETING_CONTACT } from "@/lib/marketing-data";
 import { MotionReveal, PillOutlineBadge, ThankYouFooter } from "./MarketingChrome";
 
 const OUTREACH_SCRIPTS = [
   {
     id: "whatsapp",
-    label: "WhatsApp Local Demo",
-    target: "Goa Cafés, Clinics & Salons (Google Business Profile)",
-    subject: "Quick QR review standee mockup for your counter",
+    label: "WhatsApp Intro Draft",
+    target: "Outreach Experiment · Goa Local Businesses (Google Business Profile)",
+    subject: "Sample QR counter preview for easier customer review access",
     lines: [
-      "Hi [Owner Name], Samir here from Goa — visited your Google Maps listing and noticed customers clearly love your service, though only a few leave written reviews.",
-      "I built a custom tap/QR counter standee preview (RevQR) so guests can leave a 5-star review in 5 seconds before leaving the table.",
-      "Can I share a 15-second video preview tailored with your café name?",
+      "Hi [Owner Name], Samir here from Goa. While looking at local café listings on Google Maps, I built a quick RevQR counter standee preview tailored to your shop.",
+      "It gives walk-in guests a simple scan-to-review link right at the counter so it's easier for customers to share their honest experience on Google.",
+      "Happy to send over the 15-second preview image or clip if you'd like to take a look.",
     ],
   },
   {
     id: "reddit",
-    label: "Reddit Value-First Reply",
-    target: "r/smallbusiness · r/restaurateur · SaaS threads",
-    subject: "Helpful breakdown before pitching",
+    label: "Reddit Value-First Draft",
+    target: "Research & Community Note · r/smallbusiness",
+    subject: "Removing friction from customer feedback access",
     lines: [
-      "What worked best in our local tests wasn't asking harder — it was removing the 4 clicks between 'good meal' and 'Google review box'.",
-      "Put the QR link right at the point of waiting (bill folder or counter standee) so staff don't have to awkwardly remind people.",
-      "Happy to share the simple landing-page flow we use for RevQR if you want to test it.",
+      "In local business discussions, the main friction usually isn't willingness — it's customers having to search the business name after leaving.",
+      "Placing a direct QR link at the counter or receipt makes customer feedback easier to access without pressuring guests or filtering ratings.",
+      "I've been prototyping this simple flow in RevQR and testing how local venues present it.",
     ],
   },
   {
     id: "email",
-    label: "AurionStack Email Follow-Up",
-    target: "Automated Lead-Gen & Follow-Up Sequence",
-    subject: "Quick follow-up + 2-min workflow walkthrough",
+    label: "AurionStack Follow-Up Draft",
+    target: "Experiment · Email Workflow Structure",
+    subject: "Follow-up draft with relevant product overview",
     lines: [
-      "Following up on our earlier note — organized the prospect research & content gap breakdown into a 3-point summary.",
-      "Instead of generic templates, each touchpoint links directly to a custom product demo or video reel.",
-      "Reply 'YES' if you'd like me to send the live preview link.",
+      "Following up on my earlier note — sharing a concise summary of how the workflow organizes prospect research and follow-up status.",
+      "Instead of sending generic pitches, each message is tailored to the business context observed during research.",
+      "Let me know if you'd like to review a brief walkthrough.",
     ],
   },
 ];
@@ -71,9 +62,9 @@ export function CampaignsPage() {
 
           <Link
             to="/marketing"
-            className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-white/80 hover:text-white"
+            className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-white/90 hover:text-white"
           >
-            <ArrowLeft size={14} /> Back to Marketing Portfolio
+            <ArrowLeft size={14} aria-hidden="true" /> Back to Marketing Portfolio
           </Link>
 
           <div className="animate-cover-in mt-5 max-w-4xl">
@@ -81,88 +72,164 @@ export function CampaignsPage() {
               CAMPAIGNS
             </h1>
             <p className="font-behance-script -mt-2 text-5xl text-white sm:text-6xl">
-              &amp; Outreach Systems
+              &amp; Outreach Case Notes
             </p>
-            <p className="mt-4 max-w-2xl text-sm leading-relaxed text-white/85 sm:text-base">
-              How I pair creative content with real business outreach: RevQR local prospecting,
-              Reddit community listening, WhatsApp product demos, and AurionStack email automation.
+            <p className="mt-4 max-w-2xl text-sm leading-relaxed text-white/90 sm:text-base">
+              Structured documentation of my independent projects and outreach experiments — RevQR,
+              AurionStack, GapTuber, and VisioScript — clearly separating completed builds,
+              experiments, and unmeasured outcomes.
             </p>
           </div>
         </div>
       </section>
 
-      {/* White Section: RevQR Outreach Funnel & Interactive Scripts */}
+      {/* Structured 8-Part Case Studies (Crisp White Section) */}
       <section className="bg-white py-16 text-[#141414] sm:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-          <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr]">
-            <MotionReveal direction="left">
-              <div>
-                <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b80008]">
-                  Case Focus · RevQR &amp; Local Businesses
-                </p>
-                <h2 className="font-behance-heavy mt-2 text-4xl leading-tight text-[#111] sm:text-5xl">
-                  Research First. Pitch With Proof.
-                </h2>
-                <p className="mt-4 text-sm leading-7 text-neutral-700 sm:text-base">
-                  For <strong>RevQR</strong> (an independent QR-based customer review platform), I
-                  combine Google Business Profile audits, Reddit community research, targeted
-                  WhatsApp product outreach, and structured email follow-ups.
-                </p>
+          <MotionReveal>
+            <div className="mb-10 border-b border-black/10 pb-6">
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b80008]">
+                Verified Project Documentation
+              </p>
+              <h2 className="font-behance-heavy mt-1 text-3xl text-[#111] sm:text-5xl">
+                Independent Projects &amp; Experiments
+              </h2>
+              <p className="mt-2 max-w-2xl text-sm text-neutral-700">
+                Each project below uses a transparent 8-part structure distinguishing completed work
+                from outreach experiments, without fabricated metrics.
+              </p>
+            </div>
+          </MotionReveal>
 
-                <div className="mt-8 grid gap-3 sm:grid-cols-2">
-                  {[
-                    {
-                      icon: Search,
-                      num: "01",
-                      title: "GBP & Reddit Research",
-                      desc: "Find local hospitality venues with strong footfall but low online review momentum.",
-                    },
-                    {
-                      icon: Compass,
-                      num: "02",
-                      title: "Custom Product Mockup",
-                      desc: "Prepare a tailored QR/NFC counter preview before sending a single message.",
-                    },
-                    {
-                      icon: MessageCircle,
-                      num: "03",
-                      title: "Targeted WhatsApp Pitch",
-                      desc: "Short, respectful message focused on the customer's 5-second experience.",
-                    },
-                    {
-                      icon: Send,
-                      num: "04",
-                      title: "Automated Follow-Up",
-                      desc: "Track responses and run clean email follow-ups through AurionStack workflows.",
-                    },
-                  ].map(({ icon: Icon, num, title, desc }) => (
-                    <div
-                      key={num}
-                      className="m-card-lift rounded-2xl border border-black/10 bg-neutral-50 p-4"
-                    >
-                      <div className="flex items-center justify-between">
-                        <span className="font-cover-display text-xl text-[#b80008]">{num}</span>
-                        <Icon size={16} className="text-neutral-600" />
-                      </div>
-                      <h3 className="mt-2 text-sm font-extrabold text-[#111]">{title}</h3>
-                      <p className="mt-1 text-xs leading-relaxed text-neutral-600">{desc}</p>
+          <div className="grid gap-8 lg:grid-cols-2">
+            {CAMPAIGN_PROJECTS.map((proj, idx) => (
+              <MotionReveal key={proj.id} delay={idx * 60}>
+                <article className="flex h-full flex-col justify-between rounded-3xl border border-black/15 bg-neutral-50 p-6 shadow-sm sm:p-8">
+                  <div>
+                    <div className="flex flex-wrap items-center justify-between gap-2 border-b border-black/10 pb-4">
+                      <h3 className="text-xl font-extrabold text-[#111] sm:text-2xl">
+                        {proj.name}
+                      </h3>
+                      <span
+                        className={`rounded-full px-3 py-1 text-[11px] font-bold ${
+                          proj.statusBadge === "Completed Work"
+                            ? "bg-emerald-100 text-emerald-900"
+                            : "bg-amber-100 text-amber-900"
+                        }`}
+                      >
+                        {proj.statusBadge}
+                      </span>
                     </div>
-                  ))}
-                </div>
-              </div>
-            </MotionReveal>
 
-            <MotionReveal direction="right" delay={120}>
+                    <dl className="mt-5 space-y-3 text-xs leading-relaxed text-neutral-700 sm:text-sm">
+                      <div>
+                        <dt className="font-extrabold text-[#111]">1. Project overview</dt>
+                        <dd className="mt-0.5">{proj.overview}</dd>
+                      </div>
+                      <div>
+                        <dt className="font-extrabold text-[#111]">2. Objective</dt>
+                        <dd className="mt-0.5">{proj.objective}</dd>
+                      </div>
+                      <div>
+                        <dt className="font-extrabold text-[#111]">3. Target audience</dt>
+                        <dd className="mt-0.5">{proj.targetAudience}</dd>
+                      </div>
+                      <div>
+                        <dt className="font-extrabold text-[#111]">4. Problem addressed</dt>
+                        <dd className="mt-0.5">{proj.problemAddressed}</dd>
+                      </div>
+                      <div>
+                        <dt className="font-extrabold text-[#111]">5. My contribution</dt>
+                        <dd className="mt-0.5">{proj.myContribution}</dd>
+                      </div>
+                      <div>
+                        <dt className="font-extrabold text-[#111]">
+                          6. Creative or technical execution
+                        </dt>
+                        <dd className="mt-0.5">{proj.execution}</dd>
+                      </div>
+                      <div>
+                        <dt className="font-extrabold text-[#111]">7. Tools used</dt>
+                        <dd className="mt-1.5 flex flex-wrap gap-1.5">
+                          {proj.toolsUsed.map((tool) => (
+                            <span
+                              key={tool}
+                              className="rounded-full border border-neutral-300 bg-white px-2.5 py-0.5 text-[11px] font-bold text-neutral-800"
+                            >
+                              {tool}
+                            </span>
+                          ))}
+                        </dd>
+                      </div>
+                      <div className="rounded-xl border border-neutral-200 bg-white p-3">
+                        <dt className="font-extrabold text-[#b80008]">8. Actual outcome</dt>
+                        <dd className="mt-0.5 font-medium text-neutral-800">{proj.outcome}</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </article>
+              </MotionReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Bold Red Section: Visual Mockups & Outreach Copy Experiments */}
+      <section className="bg-brand-red py-16 text-white sm:py-24">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+          <MotionReveal>
+            <div className="flex flex-wrap items-end justify-between gap-6">
+              <div>
+                <PillOutlineBadge variant="white">
+                  <Workflow size={16} aria-hidden="true" /> Outreach &amp; Visual Demonstrations
+                </PillOutlineBadge>
+                <h2 className="font-behance-heavy mt-5 text-4xl leading-none sm:text-6xl">
+                  Drafts, Visuals &amp; Planning
+                </h2>
+                <span className="font-behance-script mt-1 block text-5xl text-white sm:text-6xl">
+                  experiments &amp; demonstrations
+                </span>
+              </div>
+
+              <Link
+                to="/marketing/videos"
+                className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-xs font-extrabold text-[#b80008] hover:bg-neutral-100 sm:text-sm"
+              >
+                <Film size={14} aria-hidden="true" /> Watch Video Concepts
+              </Link>
+            </div>
+          </MotionReveal>
+
+          <div className="mt-10 grid items-start gap-8 lg:grid-cols-[0.95fr_1.05fr]">
+            <MotionReveal direction="left">
               <div className="space-y-4">
                 <img
                   src="/marketing/local-outreach.png"
-                  alt="RevQR cafe table standee and WhatsApp outreach mockup"
-                  className="m-card-lift w-full rounded-2xl border border-black/10 object-cover shadow-xl"
+                  alt="RevQR cafe counter QR standee visual mockup next to espresso cup and phone"
+                  className="m-card-lift w-full rounded-2xl border border-white/25 object-cover shadow-2xl"
                 />
+                <img
+                  src="/marketing/planning-workflow.png"
+                  alt="Editorial content planning grid and workflow diagram notebook"
+                  className="m-card-lift w-full rounded-2xl border border-white/25 object-cover shadow-2xl"
+                />
+              </div>
+            </MotionReveal>
 
-                {/* Interactive Outreach Script Switcher */}
-                <div className="rounded-2xl border border-black/15 bg-white p-5 shadow-lg">
-                  <div className="flex flex-wrap gap-1.5 border-b border-neutral-100 pb-3">
+            <MotionReveal direction="right" delay={100}>
+              <div className="space-y-6">
+                {/* Interactive Outreach Draft Switcher */}
+                <div className="rounded-2xl border border-black/15 bg-white p-6 text-[#111] shadow-2xl">
+                  <div className="flex flex-wrap items-center justify-between gap-2 border-b border-neutral-100 pb-3">
+                    <span className="text-xs font-extrabold uppercase tracking-wider text-neutral-600">
+                      Outreach Copy Templates (Demonstration)
+                    </span>
+                    <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-[10px] font-bold text-amber-900">
+                      Sample Drafts
+                    </span>
+                  </div>
+
+                  <div className="mt-3 flex flex-wrap gap-1.5">
                     {OUTREACH_SCRIPTS.map((s) => (
                       <button
                         key={s.id}
@@ -171,103 +238,39 @@ export function CampaignsPage() {
                         className={`rounded-full px-3 py-1 text-[11px] font-bold transition-colors ${
                           scriptId === s.id
                             ? "bg-[#b80008] text-white"
-                            : "bg-neutral-100 text-neutral-700 hover:bg-neutral-200"
+                            : "bg-neutral-100 text-neutral-800 hover:bg-neutral-200"
                         }`}
                       >
                         {s.label}
                       </button>
                     ))}
                   </div>
+
                   <p className="mt-3 text-[11px] font-bold text-[#b80008]">{activeScript.target}</p>
                   <p className="mt-0.5 text-xs font-extrabold text-[#111]">
-                    Angle: {activeScript.subject}
+                    Focus: {activeScript.subject}
                   </p>
-                  <div className="mt-3 space-y-2 text-xs leading-relaxed text-neutral-700">
+                  <div className="mt-3 space-y-2 text-xs leading-relaxed text-neutral-800">
                     {activeScript.lines.map((line, i) => (
-                      <p key={i} className="rounded-lg bg-neutral-50 p-2.5">
+                      <p key={i} className="rounded-lg bg-neutral-50 p-3">
                         {line}
                       </p>
                     ))}
                   </div>
                 </div>
-              </div>
-            </MotionReveal>
-          </div>
-        </div>
-      </section>
 
-      {/* Bold Red Section: Technical Edge (GapTuber, VisioScript, AurionStack) */}
-      <section className="bg-brand-red py-16 text-white sm:py-24">
-        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-          <MotionReveal>
-            <div className="flex flex-wrap items-end justify-between gap-6">
-              <div>
-                <PillOutlineBadge variant="white">
-                  <Workflow size={16} /> Technical Marketing Edge
-                </PillOutlineBadge>
-                <h2 className="font-behance-heavy mt-5 text-4xl leading-none sm:text-6xl">
-                  Built With Code &amp; AI
-                </h2>
-                <span className="font-behance-script mt-1 block text-5xl text-white sm:text-6xl">
-                  for faster creative output
-                </span>
-              </div>
-
-              <Link
-                to="/marketing/videos"
-                className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-xs font-extrabold text-[#b80008] hover:bg-neutral-100 sm:text-sm"
-              >
-                <Film size={14} /> Watch Product Ads &amp; Reels
-              </Link>
-            </div>
-          </MotionReveal>
-
-          <div className="mt-10 grid items-center gap-8 lg:grid-cols-[0.95fr_1.05fr]">
-            <MotionReveal direction="left">
-              <img
-                src="/marketing/planning-workflow.png"
-                alt="Editorial planning notebook and workflow diagram"
-                className="m-card-lift w-full rounded-2xl border border-white/25 object-cover shadow-2xl"
-              />
-            </MotionReveal>
-
-            <MotionReveal direction="right" delay={120}>
-              <div className="space-y-4">
-                {[
-                  {
-                    name: "GapTuber — YouTube Market Intelligence",
-                    desc: "Custom Next.js + Chrome extension pipeline using Llama 3.3 to spot outlier topics and competitor content gaps for @NoCreditAI and @KuroRep.",
-                  },
-                  {
-                    name: "VisioScript — Video Scripting Automation",
-                    desc: "Turns raw video ideas into structured hooks, talking points, and production outlines so publishing stays consistent every week.",
-                  },
-                  {
-                    name: "AurionStack — Email & Lead-Gen Workflows",
-                    desc: "Organizes prospect lists, automates follow-up tracking, and connects product landing pages directly to WhatsApp and email outreach.",
-                  },
-                ].map((proj) => (
-                  <div
-                    key={proj.name}
-                    className="m-card-lift rounded-2xl border border-white/25 bg-black/15 p-5 backdrop-blur-sm"
-                  >
-                    <h3 className="text-base font-extrabold text-white">{proj.name}</h3>
-                    <p className="mt-1.5 text-sm leading-relaxed text-white/85">{proj.desc}</p>
-                  </div>
-                ))}
-
-                <div className="flex flex-wrap gap-3 pt-2">
+                <div className="flex flex-wrap gap-3">
                   <a
-                    href="mailto:sameermanigar643@gmail.com"
-                    className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-xs font-extrabold text-[#b80008]"
+                    href={`mailto:${MARKETING_CONTACT.email}`}
+                    className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-xs font-extrabold text-[#b80008] hover:bg-neutral-100"
                   >
-                    <Mail size={14} /> Email Samir
+                    <Mail size={14} aria-hidden="true" /> Email Samir
                   </a>
                   <Link
                     to="/"
-                    className="inline-flex items-center gap-2 rounded-full border border-white/50 px-5 py-2.5 text-xs font-bold text-white hover:bg-white hover:text-[#b80008]"
+                    className="inline-flex items-center gap-2 rounded-full border border-white/60 px-5 py-2.5 text-xs font-bold text-white hover:bg-white hover:text-[#b80008]"
                   >
-                    View Full Dev Portfolio <ArrowUpRight size={14} />
+                    CS / Dev Portfolio <ArrowUpRight size={14} aria-hidden="true" />
                   </Link>
                 </div>
               </div>

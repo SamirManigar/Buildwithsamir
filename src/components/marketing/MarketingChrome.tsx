@@ -4,12 +4,16 @@ import {
   ArrowUpRight,
   BookOpenText,
   Film,
+  Instagram,
+  Linkedin,
   Mail,
   MapPin,
   Menu,
   MessageCircle,
+  Phone,
   Play,
   X,
+  Youtube,
 } from "lucide-react";
 import { MARKETING_CONTACT, type RealVideoShowcase } from "@/lib/marketing-data";
 
@@ -31,21 +35,21 @@ export function MotionReveal({
     const el = ref.current;
     if (!el) return;
     const rect = el.getBoundingClientRect();
-    if (rect.top < window.innerHeight + 160) {
+    if (rect.top < window.innerHeight + 180) {
       setVisible(true);
       return;
     }
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
-          if (entry.isIntersecting || entry.boundingClientRect.top < window.innerHeight + 160) {
+          if (entry.isIntersecting || entry.boundingClientRect.top < window.innerHeight + 180) {
             setVisible(true);
             observer.disconnect();
             break;
           }
         }
       },
-      { threshold: 0.01, rootMargin: "140px 0px 140px 0px" },
+      { threshold: 0.01, rootMargin: "160px 0px 160px 0px" },
     );
     observer.observe(el);
     return () => observer.disconnect();
@@ -78,7 +82,7 @@ export function ReelVideoCard({
     <article
       className={`m-card-lift flex flex-col overflow-hidden rounded-2xl border shadow-xl ${
         variant === "dark"
-          ? "border-white/20 bg-[#121316] text-white"
+          ? "border-white/25 bg-[#121316] text-white"
           : "border-black/15 bg-white text-[#111]"
       }`}
     >
@@ -96,28 +100,26 @@ export function ReelVideoCard({
           <>
             <img
               src={video.posterSrc}
-              alt={video.title}
+              alt={`${video.title} — ${video.classification} preview frame`}
               loading="lazy"
               className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
             />
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30" />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-black/35" />
 
-            {/* Top badges */}
             <div className="pointer-events-none absolute left-3 right-3 top-3 flex items-center justify-between gap-2">
-              <span className="rounded-full bg-black/75 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
+              <span className="rounded-full bg-black/80 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
                 {video.aspect} · {video.duration}
               </span>
-              <span className="rounded-full bg-black/70 px-2.5 py-1 text-[10px] font-semibold text-white/90 backdrop-blur-sm">
-                Drive Stream
+              <span className="rounded-full bg-[#b80008] px-2.5 py-1 text-[10px] font-bold text-white shadow">
+                {video.classification}
               </span>
             </div>
 
-            {/* Center Play Button (lazy-loads Drive preview iframe on click) */}
             <button
               type="button"
               onClick={() => setEmbedActive(true)}
               aria-label={`Play ${video.title}`}
-              className="absolute inset-0 flex items-center justify-center bg-black/10 transition-colors hover:bg-black/25"
+              className="absolute inset-0 flex items-center justify-center bg-black/10 transition-colors hover:bg-black/25 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white"
             >
               <span className="grid h-14 w-14 place-items-center rounded-full bg-[#b80008]/95 text-white shadow-2xl transition-transform hover:scale-110">
                 <Play size={22} className="ml-0.5" fill="currentColor" />
@@ -130,7 +132,11 @@ export function ReelVideoCard({
       <div className="flex flex-1 flex-col justify-between p-4">
         <div>
           <div className="flex items-center justify-between gap-2">
-            <p className="text-[10px] font-bold uppercase tracking-wider text-[#b80008]">
+            <p
+              className={`text-[10px] font-bold uppercase tracking-wider ${
+                variant === "dark" ? "text-red-300" : "text-[#b80008]"
+              }`}
+            >
               {video.subtitle}
             </p>
             <div className="flex items-center gap-2">
@@ -150,31 +156,61 @@ export function ReelVideoCard({
                 rel="noopener noreferrer"
                 className={`inline-flex items-center gap-0.5 text-[10px] font-bold transition-colors ${
                   variant === "dark"
-                    ? "text-neutral-400 hover:text-white"
-                    : "text-neutral-500 hover:text-[#b80008]"
+                    ? "text-neutral-300 hover:text-white"
+                    : "text-neutral-600 hover:text-[#b80008]"
                 }`}
               >
-                Drive <ArrowUpRight size={11} aria-hidden="true" />
+                Open in Drive <ArrowUpRight size={11} aria-hidden="true" />
               </a>
             </div>
           </div>
+
           <h4 className="mt-1 text-sm font-extrabold leading-snug">{video.title}</h4>
           <p
             className={`mt-1.5 text-xs leading-relaxed ${
-              variant === "dark" ? "text-neutral-300" : "text-neutral-600"
+              variant === "dark" ? "text-neutral-200" : "text-neutral-700"
             }`}
           >
             {video.description}
           </p>
+
+          <div
+            className={`mt-2.5 space-y-1 rounded-lg p-2.5 text-[11px] leading-snug ${
+              variant === "dark"
+                ? "bg-white/5 text-neutral-200"
+                : "border border-neutral-200 bg-neutral-50 text-neutral-700"
+            }`}
+          >
+            <p>
+              <strong className={variant === "dark" ? "text-white" : "text-[#111]"}>
+                My contribution:
+              </strong>{" "}
+              {video.myContribution}
+            </p>
+            <p>
+              <strong className={variant === "dark" ? "text-white" : "text-[#111]"}>Credit:</strong>{" "}
+              {video.editorCredit}
+            </p>
+            {video.unofficialDisclaimer && (
+              <p
+                className={`pt-1 text-[10px] font-semibold ${
+                  variant === "dark" ? "text-amber-300" : "text-[#8a0006]"
+                }`}
+              >
+                {video.unofficialDisclaimer}
+              </p>
+            )}
+          </div>
         </div>
+
         <div className="mt-3 flex flex-wrap gap-1.5 pt-2">
           {video.tools.map((t) => (
             <span
               key={t}
               className={`rounded-full px-2.5 py-0.5 text-[10px] font-bold ${
                 variant === "dark"
-                  ? "bg-white/10 text-neutral-200"
-                  : "border border-neutral-200 bg-neutral-50 text-neutral-700"
+                  ? "bg-white/10 text-neutral-100"
+                  : "border border-neutral-200 bg-neutral-50 text-neutral-800"
               }`}
             >
               {t}
@@ -212,8 +248,8 @@ export function MarketingHeader() {
             </span>
             <span>SAMIR MANIGAR</span>
           </Link>
-          <span className="hidden whitespace-nowrap text-xs font-medium text-neutral-400 xl:inline">
-            / SOCIAL MEDIA &amp; DIGITAL MARKETING
+          <span className="hidden whitespace-nowrap text-xs font-semibold text-neutral-500 xl:inline">
+            / DIGITAL CONTENT &amp; SOCIAL MEDIA MARKETING
           </span>
         </div>
 
@@ -228,7 +264,7 @@ export function MarketingHeader() {
                 className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors ${
                   active
                     ? "bg-[#b80008] text-white"
-                    : "text-neutral-700 hover:bg-neutral-100 hover:text-[#111]"
+                    : "text-neutral-800 hover:bg-neutral-100 hover:text-[#111]"
                 }`}
               >
                 {Icon && <Icon size={13} aria-hidden="true" />}
@@ -248,7 +284,7 @@ export function MarketingHeader() {
             to="/"
             className="inline-flex items-center gap-1 whitespace-nowrap rounded-full bg-[#111] px-3.5 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-[#b80008]"
           >
-            Dev Portfolio <ArrowUpRight size={13} aria-hidden="true" />
+            CS / Dev Portfolio <ArrowUpRight size={13} aria-hidden="true" />
           </Link>
         </div>
 
@@ -256,7 +292,8 @@ export function MarketingHeader() {
           type="button"
           onClick={() => setOpen((v) => !v)}
           aria-label={open ? "Close menu" : "Open menu"}
-          className="grid h-9 w-9 place-items-center rounded-lg border border-neutral-200 text-neutral-800 lg:hidden"
+          aria-expanded={open}
+          className="grid h-9 w-9 place-items-center rounded-lg border border-neutral-300 text-neutral-900 lg:hidden"
         >
           {open ? <X size={18} /> : <Menu size={18} />}
         </button>
@@ -293,7 +330,7 @@ export function MarketingHeader() {
               onClick={() => setOpen(false)}
               className="rounded-lg bg-[#111] px-3 py-2 text-sm font-semibold text-white"
             >
-              Main Dev Portfolio ↗
+              CS / Dev Portfolio ↗
             </Link>
           </div>
         </div>
@@ -311,7 +348,7 @@ export function PillOutlineBadge({
 }) {
   return (
     <span
-      className={`inline-flex items-center gap-2 rounded-full border-[1.5px] px-6 py-2 text-base font-bold tracking-tight sm:text-lg ${
+      className={`inline-flex items-center gap-2 rounded-full border-[1.5px] px-5 py-2 text-sm font-bold tracking-tight sm:px-6 sm:text-base ${
         variant === "white" ? "border-white text-white" : "border-[#141414] bg-white text-[#141414]"
       }`}
     >
@@ -320,7 +357,6 @@ export function PillOutlineBadge({
   );
 }
 
-/** Hand-drawn dashed curly arrow matching the Behance presentation */
 export function CurlyArrow({
   color = "#ffffff",
   direction = "right-down",
@@ -409,49 +445,89 @@ export function CurlyArrow({
 
 export function ThankYouFooter() {
   return (
-    <footer id="contact" className="border-t border-black/10 bg-white text-[#141414]">
-      <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-28 lg:px-12">
+    <footer id="contact" className="scroll-mt-16 border-t border-black/10 bg-white text-[#141414]">
+      <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24 lg:px-12">
         <MotionReveal>
           <div className="flex flex-col items-center text-center">
             <p className="text-xs font-bold uppercase tracking-[0.24em] text-[#b80008]">
-              Let&apos;s work together
+              Let&apos;s Connect
             </p>
-            <h2 className="font-behance-script mt-3 text-7xl leading-none text-[#111] sm:text-8xl md:text-9xl">
+            <h2 className="font-behance-script mt-3 text-7xl leading-none text-[#111] sm:text-8xl">
               Thank You!
             </h2>
-            <p className="mt-4 max-w-xl text-sm leading-relaxed text-neutral-600 sm:text-base">
-              Available for full-time Social Media &amp; Digital Marketing roles in Goa (Mapusa
-              commute) and freelance product ad &amp; content collaborations.
+            <p className="mt-4 max-w-2xl text-sm font-medium leading-relaxed text-neutral-700 sm:text-base">
+              {MARKETING_CONTACT.availability}
             </p>
 
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
               <a
                 href={`mailto:${MARKETING_CONTACT.email}`}
-                className="inline-flex items-center gap-2 rounded-full bg-[#111] px-6 py-3 text-sm font-semibold text-white transition-all hover:scale-[1.02] hover:bg-[#b80008]"
+                className="inline-flex items-center gap-2 rounded-full bg-[#111] px-5 py-3 text-xs font-bold text-white transition-all hover:scale-[1.02] hover:bg-[#b80008] sm:text-sm"
               >
                 <Mail size={15} aria-hidden="true" />
                 {MARKETING_CONTACT.email}
               </a>
               <a
+                href={`tel:${MARKETING_CONTACT.whatsapp}`}
+                className="inline-flex items-center gap-2 rounded-full border border-neutral-300 px-5 py-3 text-xs font-bold text-neutral-900 transition-colors hover:border-[#b80008] hover:text-[#b80008] sm:text-sm"
+              >
+                <Phone size={14} aria-hidden="true" />
+                {MARKETING_CONTACT.whatsappDisplay}
+              </a>
+              <a
                 href={`https://wa.me/${MARKETING_CONTACT.whatsapp.slice(1)}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-full bg-[#b80008] px-6 py-3 text-sm font-semibold text-white transition-all hover:scale-[1.02] hover:bg-[#111]"
+                className="inline-flex items-center gap-2 rounded-full bg-[#b80008] px-5 py-3 text-xs font-bold text-white transition-all hover:scale-[1.02] hover:bg-[#111] sm:text-sm"
               >
                 <MessageCircle size={15} aria-hidden="true" />
-                WhatsApp {MARKETING_CONTACT.whatsappDisplay}
+                WhatsApp
               </a>
               <a
                 href={MARKETING_CONTACT.resume}
                 download="Samir_Manigar_Social_Media_Marketing_Resume.pdf"
-                className="inline-flex items-center gap-2 rounded-full border border-neutral-300 px-5 py-3 text-sm font-semibold text-neutral-800 transition-colors hover:border-[#b80008] hover:text-[#b80008]"
+                className="inline-flex items-center gap-2 rounded-full border border-neutral-300 px-5 py-3 text-xs font-bold text-neutral-900 transition-colors hover:border-[#b80008] hover:text-[#b80008] sm:text-sm"
               >
                 <BookOpenText size={15} aria-hidden="true" />
                 Download Résumé
               </a>
             </div>
 
-            <div className="mt-10 flex flex-wrap items-center justify-center gap-4 text-xs font-semibold text-neutral-500">
+            {/* Clickable Social Channels & Profiles */}
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+              <a
+                href={MARKETING_CONTACT.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-full bg-neutral-100 px-4 py-2 text-xs font-bold text-neutral-800 transition-colors hover:bg-[#b80008] hover:text-white"
+              >
+                <Instagram size={14} aria-hidden="true" />
+                {MARKETING_CONTACT.instagramHandle}
+              </a>
+              {MARKETING_CONTACT.youtubeChannels.map((ch) => (
+                <a
+                  key={ch.handle}
+                  href={ch.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-neutral-100 px-4 py-2 text-xs font-bold text-neutral-800 transition-colors hover:bg-[#b80008] hover:text-white"
+                >
+                  <Youtube size={14} aria-hidden="true" />
+                  {ch.handle}
+                </a>
+              ))}
+              <a
+                href={MARKETING_CONTACT.linkedinUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-full bg-neutral-100 px-4 py-2 text-xs font-bold text-neutral-800 transition-colors hover:bg-[#0A66C2] hover:text-white"
+              >
+                <Linkedin size={14} aria-hidden="true" />
+                LinkedIn
+              </a>
+            </div>
+
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4 text-xs font-semibold text-neutral-600">
               <Link to="/marketing" className="hover:text-[#b80008]">
                 Portfolio Overview
               </Link>
@@ -465,16 +541,16 @@ export function ThankYouFooter() {
               </Link>
               <span>·</span>
               <Link to="/" className="hover:text-[#b80008]">
-                Main Dev Portfolio ↗
+                CS / Dev Portfolio ↗
               </Link>
             </div>
           </div>
         </MotionReveal>
 
-        <div className="mt-16 flex flex-col items-center justify-between gap-3 border-t border-black/10 pt-6 text-xs text-neutral-500 sm:flex-row">
+        <div className="mt-14 flex flex-col items-center justify-between gap-3 border-t border-black/10 pt-6 text-xs text-neutral-600 sm:flex-row">
           <p className="flex items-center gap-1.5">
             <MapPin size={13} className="text-[#b80008]" aria-hidden="true" />
-            {MARKETING_CONTACT.location} · {MARKETING_CONTACT.availability}
+            {MARKETING_CONTACT.location} · Open to Goa &amp; Remote India roles
           </p>
           <p>
             © {new Date().getFullYear()} {MARKETING_CONTACT.name}
